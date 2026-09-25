@@ -2,7 +2,7 @@
 
 - Participants must be able to see their local game being played.
 - Admin must be able to see any game being played.
-- Games must be able to be recorded and replayed.
+- A subset games must be able to be recorded and replayed.
 - Participants must be able to write their code in at least Typescript, C# and python.
 - Admins must be able to provide a test code to play against any player who wants to test their code on their computer.
 - Admins must be able to create any kind of 2D grid based game of their liking without modifying the code that we (RenaEngine) ship.
@@ -23,6 +23,7 @@ architecture-beta
 	service userPage(internet)[User Page] in web
 
 	service server(server)[Game Server] in re
+	service generator(server)[SDK Generator Lib] in re
 
 	service clientCode(disk)[Participant Client Code] in code
 	service testClient(disk)[Admin Client Code] in code
@@ -34,11 +35,12 @@ architecture-beta
 	userPage:B --> T:renderer
 	admin:R --> B:server{group}
 	userPage:R --> T:server{group}
+	server:R --> L:generator
 ```
 
 ## Security
 
-The main communication method between each component is HTTPS (via a self signed certificate) and what are called "user tokens". User tokens are a combination of ID+password to allow identifying and authorizing each player and admin. Each time a request is made to the web server, it must be sent with a password and be authorized for the request to go through.
+The main communication method between each component is HTTPS (via a self signed certificate but with verfication disabled) and what are called "user tokens". User tokens are a combination of ID+password to allow identifying and authorizing each player and admin. Each time a request is made to the web server, it must be sent with a password and be authorized for the request to go through.
 
 **Admin Token**
 `ADMIN-{randompassword}`
@@ -52,10 +54,13 @@ A minimal React component that renders a series of server side events of game up
 
 Why SSE? Because its simpler and we don't need two sided communication. The web viewer is only to see whats going on.
 
-The main part of the renderer is, given a playerId, it renders every single renderable item given by the server event. The server shall only sends updated items (ie ones that have not changed in position, asset, or size). A renderable item looks like this:
+The main part of the renderer is, given a series of SSEs, it renders every single renderable item given by the server event. The server shall only sends updated items (ie ones that have not changed in position, asset, or size). A renderable item looks like this:
 
 ```json
-[{"id": "...", "position": [x,y], "assetPath": "/assets/ballon.svg", "size": [x,y], "type": "object", "layer": 2}, {..., "type": "object"}]
+{
+"index": 0,
+"changes": [{"id": "...", "position": [x,y], "assetPath": "/assets/ballon.svg", "size": [x,y], "type": "object", "layer": 2}, {..., "type": "object"}]
+}
 ```
 
 The game viewer is there for 2 reasons:
@@ -79,6 +84,8 @@ The purpose of the user page is to help the user manage their code and view thei
 
 Via this page the users should be able to upload a zip file of their code in their preferred language. They can also upload a recorded game file and see that game at the speed of their choice.
 
+The user page is the one concerned with subscribing to SSE's and keeping them in touch. The SSE's will be sent with a number and if the client misses any of them, they can resubscribe to the event using the last index to see pickup where they left off.
+
 ### Game Server
 
 The purpose of the Game Server is to run games. Everything that should be here should support this purpose.
@@ -88,7 +95,7 @@ The purpose of the Game Server is to run games. Everything that should be here s
 The core of the game lives here (C# + Asp Net) via a `public ClientState DoAction(string playerId, Action action)` loop. Every time that the player client code sends a GRPC request to do an action, the server executes that action for a player and returns the new state that the player should see.
 
 ```csharp
-public PlayerState DoAction(Map<String, PlayerAction> playerIdToAction)
+public PlayerState DoAction(string playerId, PlayerAction action)
 {
 	Vector2 delta = new();
 	switch (action.Direction)
@@ -107,7 +114,9 @@ public PlayerState DoAction(Map<String, PlayerAction> playerIdToAction)
 }
 ```
 
-#### Code Generation
+### Code Generation
+
+The code generation will be done as a separate tested library that will generate all of the SDK's that will be dynamically called via the server.
 
 Since the Server is done in C# and Protobuf, we use [protobuf-net](https://docs.protobuf-net.dev/) to dynamically create GRPC type descriptors and server descriptors to receive and send data. Something that looks like:
 
@@ -154,9 +163,9 @@ while (true) {
 
 #### Recordings
 
-Each round of plays between players, the server will choose a (configurable) number of random plays to record. Every event that would be sent as an SSE to the client as well as the final game statistics (score and number of steps, player) will be recorded.
+Each round of plays between players, the server will choose a (configurable) number of random plays to record. Every game event that **would** be sent as an SSE to the client as well as the final game statistics (score and number of steps, player) will be recorded.
 
-These recordings will be stored via files and make them accessible via static HTTPS requests done through the web server `HTTP GET /games/[playerToken]/[recordingNumber]` so users can only see their own games.
+These recordings will be stored via files and make them accessible via static HTTPS requests done through the web server `HTTP GET /games/[recordingNumber]` using their user token so users can only see their own games.
 
 #### Leader board
 
@@ -197,7 +206,7 @@ The admin page is the visual overview of what is going on in the game server. It
 ```mermaid
 sequenceDiagram
 
-Player->>+Server: POST /code/[participantId] (latest code)
+Player->>+Server: POST /code (using user token to upload latest code)
 
 Server-->>-Player: OK
 
@@ -208,7 +217,7 @@ Server-->>-Player: OK
 ```mermaid
 sequenceDiagram
 
-PlayerCode->>+Server: GRPC /DoAction/[playerId]
+PlayerCode->>+Server: GRPC /DoAction
 Server-->>+Viewer: SSE {"updated": [objectId: position]}
 Server->>-PlayerCode: GRPC {"updatedState": {...}}
 ```
