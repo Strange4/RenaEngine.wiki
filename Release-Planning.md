@@ -1,5 +1,7 @@
 # Iteration 1 (October 6th, 2026)
 
+Iteration 1 is mainly focused on the logistics of the project which includes, but is not limited to, software structure planning, stakeholder communications, software tools assessment and team setup.
+
 ## Tasks and Story Point Allocation
 
 ## Burndown Chart
