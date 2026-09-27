@@ -1,12 +1,12 @@
 ## Requirements
 
-- Participants must be able to see their local game being played.
+- Participants must be able to see and "debug"their local game being played.
+- Participants must be able test their latest uploaded code.
 - Admin must be able to see any game being played.
 - A subset games must be able to be recorded and replayed.
 - Participants must be able to write their code in at least Typescript, C# and python.
 - Admins must be able to provide a test code to play against any player who wants to test their code on their computer.
 - Admins must be able to create any kind of 2D grid based game of their liking without modifying the code that we (RenaEngine) ship.
-- Players must be able to confront each other in a round robin style of confrontations where each player goes against every other player.
 
 ## System Architecture
 
