@@ -25,8 +25,8 @@ architecture-beta
 	service server(server)[Game Server] in re
 	service generator(server)[SDK Generator Lib] in re
 
-	service clientCode(disk)[Participant Client Code] in code
-	service testClient(disk)[Admin Client Code] in code
+	service clientCode(disk)[Participant Agent Code] in code
+	service testClient(disk)[Admin Agent Code] in code
 
 	renderer:R <-- L:server
 	userPage:L <--> R: clientCode
@@ -45,8 +45,8 @@ The main communication method between each component is HTTPS (via a self signed
 **Admin Token**
 `ADMIN-{randompassword}`
 
-**User Token**
-`USER-{number}-{randompassword}`
+**Participant Token**
+`PARTICIPANT-{number}-{randompassword}`
 
 ### Game Viewer
 
@@ -78,13 +78,20 @@ The web server handles authorization and authentication for every player token a
 
 The only part of the game server that is not communicating to any user via the website are the SSE for individual games being played live for a specific player.
 
-### User Page
+### Participant Page
 
-The purpose of the user page is to help the user manage their code and view their games.
+The purpose of the participant page is to help the participants manage their code and view their games.
 
 Via this page the users should be able to upload a zip file of their code in their preferred language. They can also upload a recorded game file and see that game at the speed of their choice.
 
 The user page is the one concerned with subscribing to SSE's and keeping them in touch. The SSE's will be sent with a number and if the client misses any of them, they can resubscribe to the event using the last index to see pickup where they left off.
+
+#### Debugging, Testing, Playing
+
+There are 3 modes that a participants can "run" their code
+1. Debugging: Locally on their laptop sending messages to the server and playing against an admin test agent (as soon as the game is done it resets to play again)
+2. Testing: Participants queue in to make their latest uploaded code run inside the server (docker) and play against the admin test agent (can only requeue when their game was played)
+3. Playing: When the administrators decide, the last uploaded version of a participants code will be put against the other participant's agents
 
 ### Game Server
 
