@@ -15,10 +15,10 @@ The admin page is the page that is responsible for managing the game server as a
 This page needs to:
 - Create/Delete new participant tokens (post request to game server)
 - Pause submissions of code
-- Toggle leader board on/off
+- Toggle leaderboard on/off
 - Allow uploads of admin test agent as .zip files
 - View all games that are being played currently (query param for the participant number without password)
-- View the leader board and all of the latest saved games.
+- View the leaderboard and all of the latest saved games.
 - Start the games  between participant agents 
 
 # Participant Page
