@@ -29,9 +29,9 @@ const changes: RenderableChange[] = [
 
 ```typescript
 interface Renderable {
-	id: stirng;
+	id: string;
 	position: [number, number];
-	assetPath: stirng;
+	assetPath: string;
 	size: [number, number];
 	type: RenderableType,
 	layer: number
