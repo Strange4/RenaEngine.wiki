@@ -1,11 +1,6 @@
 <!-- TODO: -->
 <!-- i feel like we should expand on the compilation infra, we need to talk about what we're doing to mitigate bad compilations. We can mention how we will have restricted actions through the SDKs and how that helps us make our code free from compile errors. -->
 
-<<<<<<< HEAD
-<!-- We could also introduce cooldown compilation to make sure that the team's code gets compiled and runs on the test runs. What we could do is that the test batches have a time until when you can submit the code, then all of the code gets compiled (if we can find a way to batch compile multiple solutions that we know are gonna run against each other -->
-
-=======
->>>>>>> 519fb4f2e21eac33bef34c24ad00585cf28051f6
 The game server is the brains of the game operation. It manages running the simulations for the players. In order to save on compute, most of the simulation will be headless, that is they will run without a graphical aspect to them. We will have two types of runs: test runs against a bot made by the organizers and shared amongst all participants in order to help their development as well as scored runs that will be against either the environment of the game (PvE) or against other players' solutions (PvP).
 
 # Requirements
@@ -23,26 +18,20 @@ Players will have 3 SDKs (Software Development Kits) available to them to code i
 
 The role of the game server is to offer access to the "production" environment where their solutions will run. Since there's a discrepency of hardware between the participants and the hosts, there needs to be an option to run tests on the final hardware. Thus, the players will be able to run simulations of their solutions against their locally available test case as well as some extra ones only available on the server, which have their implementation publicized. The interactions between their solution and the test cases will be saved, enable participants to replay the simulations at will locally, to save server compute.
 
-<<<<<<< HEAD
-=======
 ## Compilation
 
 The code each player submits will be compiled and monitered inside compilation containers with cooldown compilation to make sure that the team's code gets compiled and runs on the test runs. The players will only send their files and the server will take care of compilation their solution and bundling them together.
 
 As explain in more details in [User Managment](#user-management), there will be test batches for which player will be able to queue. They will have up until a set amount before the test, for example 5 minutes, to submit their code so it can get compiled on time and we batch code that is going to run against each other in the same container.
 
->>>>>>> 519fb4f2e21eac33bef34c24ad00585cf28051f6
 # Simulations
 
 The goal is to have the simulations run separatly from the graphics. This enables to us to simply store the server and client interactions as a sequence of linear events or actions from either side. This makes the game "run" headless as we can simply refer to these saved events in order to reconstruct the session and offload the rendering to the user.
 
 Running simulations will mean running uncompiled code that might break. In order to mitigate the risks, there will be a docker container pool architecture where pools for each support programming language are readily available. Containers are ideal in this situation as they are cheap to spin up, they offer constant communications and file transfers, and they offer a sandbox environment. The execution of each simulation will be limited to a predetermined game time set by the host.
 
-<<<<<<< HEAD
-=======
 The pool management would be done with Kubernetes Pods where we can bundle containers for: 1-2 player's code depending on the nature of the game, logging/event storage, game session management for the games happening. This architecture would help us to bundle all the functionnality and infrastructure for running the game matches.
 
->>>>>>> 519fb4f2e21eac33bef34c24ad00585cf28051f6
 # User Management
 
 A load balance and a queue system will be needed in order for participants to be able to test their code on the host's infrastructure. Although most of the testing should be done on the participant's own hardware, it is good to offer the opportunity to run their solution on the host's hardware in order to fix any gaps in implementations.
