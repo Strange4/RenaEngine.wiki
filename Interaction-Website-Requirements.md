@@ -17,7 +17,6 @@ This page needs to:
 - Pause submissions of code
 - Toggle leaderboard on/off
 - Allow uploads of admin test agent as .zip files
-- View all games that are being played currently (query param for the participant number without password)
 - View the leaderboard and all of the latest saved games.
 - Start the games  between participant agents 
 

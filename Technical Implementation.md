@@ -88,10 +88,7 @@ The user page is the one concerned with subscribing to SSE's and keeping them in
 
 #### Debugging, Testing, Playing
 
-There are 3 modes that a participants can "run" their code
-1. Debugging: Locally on their laptop sending messages to the server and playing against an admin test agent (as soon as the game is done it resets to play again)
-2. Testing: Participants queue in to make their latest uploaded code run inside the server (docker) and play against the admin test agent (can only requeue when their game was played)
-3. Playing: When the administrators decide, the last uploaded version of a participants code will be put against the other participant's agents
+See [Game Modes](./Game%20Server%20Requirements.md#game-modes) TLDR: Debugging is player code running on their computer, testing is player code running in a docker container on the server against admin agent, playing is against real opponents.
 
 ### Game Server
 
@@ -102,22 +99,35 @@ The purpose of the Game Server is to run games. Everything that should be here s
 The core of the game lives here (C# + Asp Net) via a `public ClientState DoAction(string playerId, Action action)` loop. Every time that the player client code sends a GRPC request to do an action, the server executes that action for a player and returns the new state that the player should see.
 
 ```csharp
-public PlayerState DoAction(string playerId, PlayerAction action)
+// All games must implement this interface
+public interface IGame<S, A>
+where S : class
+where A : class
 {
-	Vector2 delta = new();
-	switch (action.Direction)
+    Dictionary<string, S> DoAction(Dictionary<string, A> playerToAction);
+    Collection<IRenderable> GetRenderables() { return []; }
+}
+
+// Walking around game
+public Dictionary<string, PlayerState> DoAction(Dictionary<string, PlayerAction> playerToAction)
+{
+	foreach ((string id, PlayerAction action) in playerToAction)
 	{
-		case MovementDirection.Up:
-			delta = new Vector2(0, 1); break;
-		case MovementDirection.Down:
-			delta = new Vector2(0, -1); break;
-		case MovementDirection.Left:
-			delta = new Vector2(-1, 0); break;
-		case MovementDirection.Right:
-			delta = new Vector2(1, 0); break;
+		Vector2 delta = new();
+		switch (action.Direction)
+		{
+			case MovementDirection.Up:
+				delta = new Vector2(0, 1); break;
+			case MovementDirection.Down:
+				delta = new Vector2(0, -1); break;
+			case MovementDirection.Left:
+				delta = new Vector2(-1, 0); break;
+			case MovementDirection.Right:
+				delta = new Vector2(1, 0); break;
+		}
+		this.players[id].Position += delta;
 	}
-	this.Player.Position += delta;
-	return new PlayerState { Position = this.Player.Position };
+	return this.players.ToDictionary(kvp => kvp.Key, kvp => new PlayerState { Position = kvp.Value.Position });
 }
 ```
 
