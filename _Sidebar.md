@@ -22,17 +22,31 @@
 
 
 **[[Risks]]**
+
 **[[User Consent and End-User License Agreement]]**
+
 **[[Legal and Ethical Issues]]**
+
 **[[Economic]]**
+
 **[[Budget]]**
+
 **[[Personas]]**
+
 **[[Diversity Statement]]**
+
 **[[Overall Architecture and Class Diagrams]]**
+
 **[[Infrastructure and Tools]]**
+
 **[[Name Conventions]]**
+
 **[[Testing Plan and Continuous Integration]]**
+
 **[[Security]]**
+
 **[[Performance]]**
+
 **[[Deployment Plan and Infrastructure]]**
+
 **[[Missing knowledge and Independent Learning]]**
