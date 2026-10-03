@@ -6,8 +6,6 @@ Note taker: <rotate person><br>
 Notes: <bullet points><br>
 Action items: <bullet points on what you will do, ideally linked to issues>
 
-* 2026-10-03: Meeting #1: Team Division Presentation & Team Sync
-
 ***
 ### Meeting #1: Team Division Presentation & Team Sync
 **Attendance**: nicolas-zampieri, SacciadisG, lucaieraci, kcrri
