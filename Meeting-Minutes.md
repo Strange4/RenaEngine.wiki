@@ -17,9 +17,7 @@ Action items: <bullet points on what you will do, ideally linked to issues>
 
 ***
 ### Meeting #1: Team Division Presentation & Team Sync
-**Attendance**: <br>
-
-CanadianMaple-Syrup, YehJordan, Dopyo, JenLys, Marian-Hristov, nicolas-zampieri, SacciadisG, Strange4, lucaieraci, DallaliRim, benjaminsunliu, kcrri
+**Attendance**: CanadianMaple-Syrup, YehJordan, Dopyo, JenLys, Marian-Hristov, nicolas-zampieri, SacciadisG, Strange4, lucaieraci, DallaliRim, benjaminsunliu, kcrri
 <br> 
 
 **Absent**: NONE
@@ -39,7 +37,6 @@ CanadianMaple-Syrup, YehJordan, Dopyo, JenLys, Marian-Hristov, nicolas-zampieri,
 - An “Epic 0” will be created for any boilerplate setup.
 - Commit rules & formatting standards have been published. Check the discord to ensure that if you co-author substantially, you get your credit.
 
-<br>
 **Action items**: 
 - Split the discord & project workload into teams.
 - Communicate amongst sub-teams & create user stories for future workload.
