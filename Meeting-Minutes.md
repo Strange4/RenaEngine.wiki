@@ -1,16 +1,16 @@
-Template:
-<Date>
-Attendance: <people’s names>
-Absent: <people’s names>
-Note taker: <rotate person>
-Notes: <bullet points>
+Template: <br>
+<Date> <br>
+Attendance: <people’s names><br>
+Absent: <people’s names> <br>
+Note taker: <rotate person><br>
+Notes: <bullet points><br>
 Action items: <bullet points on what you will do, ideally linked to issues>
 
 # Sub-team Meeting Minutes
 
-* Team Website Meeting Minutes
-* Team Server Meeting Minutes
-* Team Viewer Meeting Minutes
+* [[Team Website Meeting Minutes]]
+* [[Team Server Meeting Minutes]]
+* [[Team Viewer Meeting Minutes]]
 
 # General Meeting Minutes
-* 2026-10-03: Meeting #1: Team Division
+* 2026-10-03: [[Meeting #1: Team Division]]
