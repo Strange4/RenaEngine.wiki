@@ -13,7 +13,7 @@ Action items: <bullet points on what you will do, ideally linked to issues>
 * [[Team Viewer Meeting Minutes]]
 
 # General Meeting Minutes
-* 2026-10-03: [Meeting #1: Team Division](url)
+* 2026-10-03: [Meeting #1: Team Division](https://github.com/Strange4/RenaEngine/wiki/Meeting-Minutes#meeting-1-team-division)
 
 ***
 ### Meeting #1: Team Division
