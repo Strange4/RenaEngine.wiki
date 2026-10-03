@@ -13,4 +13,7 @@ Action items: <bullet points on what you will do, ideally linked to issues>
 * [[Team Viewer Meeting Minutes]]
 
 # General Meeting Minutes
-* 2026-10-03: [[Meeting #1: Team Division]]
+* 2026-10-03: [Meeting #1: Team Division](url)
+
+***
+### Meeting #1: Team Division
