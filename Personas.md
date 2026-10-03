@@ -3,4 +3,8 @@ The following section aims to document the various user profiles (personas) that
 
 Three user profiles will be analyzed: a competition participant, a host (competition creator), and a collaborator on the OpenSource RenaEngine. All personas have been approved by the project's stakeholder.
 
+### Participant
 
+### Host
+
+### Collaborator
