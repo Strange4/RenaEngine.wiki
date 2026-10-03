@@ -2,7 +2,7 @@
 
 **[[Home]]**
 
-**[[User Manual]]**
+**[[Collaborator User Manual]]**
 
 **[[Game Ideas]]**
 
