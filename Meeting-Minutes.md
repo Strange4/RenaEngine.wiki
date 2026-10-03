@@ -17,14 +17,14 @@ Action items: <bullet points on what you will do, ideally linked to issues>
 
 ***
 ### Meeting #1: Team Division Presentation & Team Sync
-Attendance: <br>
+**Attendance**: <br>
 CanadianMaple-Syrup, YehJordan, Dopyo, JenLys, Marian-Hristov, nicolas-zampieri, SacciadisG, Strange4, lucaieraci, DallaliRim, benjaminsunliu, kcrri
 <br> 
-Absent: NONE
+**Absent**: NONE
 <br>
-Note taker: SacciadisG
+**Note taker**: SacciadisG
 <br>
-Notes:
+**Notes**:
 - The larger project will be split into teams, with each team handling sub-projects that contribute to the overall project.
 - Everyone’s team has a requirements documents that should be referred to. Teams will be pretty self-contained and work will be amongst team members. Scope of the work can be found in the project wiki. Naturally, other members can aid the other teams in their workload, under condition that their own team’s workload is complete or blocked.
 - Each team will have one person elected to ensure that their team’s documentation/wiki follows project & professor standards.
@@ -35,7 +35,7 @@ Notes:
 - An “Epic 0” will be created for any boilerplate setup.
 - Commit rules & formatting standards have been published. Check the discord to ensure that if you co-author substantially, you get your credit.
 <br>
-Action items: 
+**Action items**: 
 - Split the discord & project workload into teams.
 - Communicate amongst sub-teams & create user stories for future workload.
 - Create Epic 0 for setup.
