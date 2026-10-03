@@ -2,6 +2,8 @@
 
 **[[Home]]**
 
+**[[User Manual]]**
+
 **[[Game Ideas]]**
 
 **[[Game Server Requirements]]**
@@ -50,3 +52,5 @@
 **[[Deployment Plan and Infrastructure]]**
 
 **[[Missing knowledge and Independent Learning]]**
+
+**[[Usability Tests]]**
