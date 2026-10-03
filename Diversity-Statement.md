@@ -1,0 +1,1 @@
+Describe how your system will deal with equity and diversity.
