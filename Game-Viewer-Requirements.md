@@ -1,10 +1,10 @@
-The game viewer is the one responsible for viewing characters, objects and map in a single game. For the sake of simplicity, we will call these "Renderables" which are all the types of things can can be rendered.
+The game viewer is responsible for displaying the visual elements of a game, such as maps, units, markers, and decorations. We call all of these elements "Renderables." A renderable does not need to represent a player.
 
 # Requirements
 General:
 - Use [PixiJs](https://pixijs.com/8.x/playground) to render the game
 - Render the next frame based on changes received
-- Generically render any game
+- Generically render any supported 2D grid-based game without game-specific Viewer code
 
 Recording Viewer:
 - Be able to speed up and slow down the animation time (time between a frame change) including pausing.
@@ -60,3 +60,13 @@ interface RenderableChange {
 	changes: Renderable[] // what changed since last index
 }
 ```
+
+# Generic Viewer Scope
+
+The Viewer should not contain game-specific concepts such as players, ships, or resources. It should only display the renderables it receives. For example, a Battleship game could represent its board as a map and its ships and hit markers as objects. The Game Server team will define how game state is converted and sent to the Viewer.
+
+# PixiJS References
+
+- [Assets](https://pixijs.com/8.x/guides/components/assets) for loading textures from asset paths.
+- [Sprite](https://pixijs.com/8.x/guides/components/scene-objects/sprite) for displaying and positioning renderables.
+- [Container](https://pixijs.com/8.x/guides/components/scene-objects/container) for grouping renderables and controlling their drawing order.
