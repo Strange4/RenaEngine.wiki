@@ -17,3 +17,20 @@ Action items: <bullet points on what you will do, ideally linked to issues>
 
 ***
 ### Meeting #1: Team Division Presentation & Team Sync
+Attendance:
+- CanadianMaple-Syrup
+- YehJordan
+- Dopyo
+- JenLys
+- Marian-Hristov
+- nicolas-zampieri
+- SacciadisG
+- Strange4
+- lucaieraci
+- DallaliRim
+- benjaminsunliu
+- kcrri
+Absent: NONE
+Note taker: SacciadisG
+Notes:
+Action items: <bullet points on what you will do, ideally linked to issues>
