@@ -33,6 +33,8 @@ Action items: <bullet points on what you will do, ideally linked to issues>
   - The server maintains global game state and distributes filtered states to eligible players.
   - Server sends states and waits for responses up to a configurable tick timeout (e.g., 0.5s – 1.0s).
   - If all expected players reply before the timeout, the server advances the tick immediately.
+<img width="911" height="503" alt="image" src="https://github.com/user-attachments/assets/b8676406-48b3-49f3-9a2d-0073757c0343" />
+
 - Late Responses & Out-of-Sync Actions:
   - If an agent misses the tick window, the server executes a default/empty action for that tick.
   - Late actions will be queued and evaluated on subsequent ticks (similar to network lag/tick handling in multiplayer games).
