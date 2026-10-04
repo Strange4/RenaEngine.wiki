@@ -170,6 +170,14 @@ public enum MovementDirection
 The server will use these dynamically created GRPC types to create [.proto](https://protobuf.dev/programming-guides/proto3/) files that are used by [client generators](https://grpc.io/docs/languages/) to create the client code for every language that we support. These will be generated via `HTTP GET /clients/[language]` which lazily generates the code, saves it to a folder in the server, creates a ZIP file and returns said zip file. Later requests for the same language will reuse the same zip file.
 
 ```typescript
+
+function playChest(state1: State) -> Action{
+	time.sleep(0.5);
+	
+	return {queen: e4};
+}
+
+
 while (true) {
   // Put your action here!
   const action: Action = {};
