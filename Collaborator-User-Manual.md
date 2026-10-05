@@ -3,8 +3,8 @@ User manual for collaborators of Rena Engine (Open Source)
 # PixiJS
 
 ## Setup
-Enter the following commands in the terminal =>
-To create a JSON file (if there is none): npm init -y
+Enter the following commands in the terminal => <br>
+To create a JSON file (if there is none): npm init -y <br>
 npm install pixi.js
 
 ## Application and Sprites
