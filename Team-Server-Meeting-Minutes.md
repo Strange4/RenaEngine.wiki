@@ -19,7 +19,7 @@ Action items: <bullet points on what you will do, ideally linked to issues>
 **Note taker**: Dopyo
 <br>
 
-**Notes**:
+**Notes**: 
 - Three Execution Modes:
   - Debugging: Local development on personal machines, allowing breakpoints/pauses (time.sleep) without timeouts.
   - Testing: Automated match against an administrative/test agent in an isolated Docker container to verify stability, memory limits, and basic action responses.
@@ -66,3 +66,4 @@ Action items: <bullet points on what you will do, ideally linked to issues>
 - Remove iteration tags from high-level Epics and ensure all sub-tasks/stories for the current sprint are appropriately assigned and estimated.
 - Confirm feasibility of Docker Compose vs. lightweight container runners for managing concurrent 1v1 match instances without Kubernetes overhead.
 
+*AI Acknowledgement: Gemini was used to organize the meeting notes into concise bullet points for this meeting*
