@@ -1,6 +1,12 @@
 User manual for collaborators of Rena Engine (Open Source)
 
 # PixiJS
+
+## Setup
+Enter the following commands in the terminal =>
+To create a JSON file (if there is none): npm init -y
+npm install pixi.js
+
 ## Application and Sprites
 
 ### **Application** 
@@ -53,3 +59,7 @@ PixiJS supports images in the following formats:
 ## Assets and Layering
 ## Review Viewer Modes and Controls
 ## Record Cross-Team Dependencies
+
+
+Sources:
+https://waelyasmina.net/articles/pixi-js-tutorial-for-complete-beginners/
