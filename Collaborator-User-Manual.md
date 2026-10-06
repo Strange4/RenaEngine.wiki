@@ -159,7 +159,11 @@ It is important to know in which state the Game Viewer is in to know what to dis
 
 
 ## Record Cross-Team Dependencies
-TODO
+* Cross-Team Dependency with the Server Team
+In renderables.ts it will be important to specify what the payload will be exactly for the game setup
+interface ViewerSetup {
+//to be determined by the server team
+}
 
 Sources:
 - https://waelyasmina.net/articles/pixi-js-tutorial-for-complete-beginners/
