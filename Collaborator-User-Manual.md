@@ -76,7 +76,39 @@ PixiJS supports images in the following formats:
 
 ## Review Viewer Modes and Controls
 ### Viewer Modes
-TODO
+
+#### **Recorded Games**
+People that are using RenaEngine should be able view their recorded games. Therefore, it is essential to provide features that enhance the user experience.
+
+PixiJS can offer rendering and update mechanisms that can fufil or help in the development of some of the Game Viewer's requirements using the [**Ticker**](https://pixijs.com/8.x/guides/components/ticker) class.
+
+| Feature | Notes |
+|---------|-------|
+| Play | ```ticker.start()```  calls listeneners every frame|
+| Pause | ```ticker.stop()``` pauses the ticker|
+| Playback Speed | ```ticker.speed``` scales time for slow motion or fast forward effects |
+--------------------------------
+
+Other required features requires more fine tuning, and is not directly supported by PixiJS. They will require their own engineered application logic.
+These features include:
+
+- Viewing of the previous change
+- Viewing of the next change
+
+#### **Live Viewing**
+It is important to know in which state the Game Viewer is in to know what to display to the users. Possible states include:
+
+- **Connecting** - The viewer is establishing a connection to a specific game.
+- **Waiting** - The viewer is receiving game data.
+- **Running** - The viewer is receiving updates and is rendering the game
+- **Ended** - All moves have been rendered and the game has ended
+
+#### **Questions**
+- Should the user be able to pause a game during a live game? (Testing games included)
+- What happens when a game/recording ends? (rendered elements and application features)
+- What is displayed when a viewer is connecting, waiting, or fails to load a game?
+- Should a game be automatically recorded at the end of a live game? 
+
 
 ### Controls
 TODO
@@ -85,4 +117,6 @@ TODO
 TODO
 
 Sources:
-https://waelyasmina.net/articles/pixi-js-tutorial-for-complete-beginners/
+- https://waelyasmina.net/articles/pixi-js-tutorial-for-complete-beginners/
+- https://pixijs.download/release/docs/ticker.html
+- https://pixijs.com/8.x/guides/getting-started/intro
