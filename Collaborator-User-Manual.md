@@ -75,7 +75,7 @@ PixiJS supports images in the following formats:
 
 
 ## Review Viewer Modes and Controls
-### Viewer Modes
+### Viewer Modes and Controls
 
 #### **Recorded Games**
 People that are using RenaEngine should be able view their recorded games. Therefore, it is essential to provide features that enhance the user experience.
@@ -109,9 +109,6 @@ It is important to know in which state the Game Viewer is in to know what to dis
 - What is displayed when a viewer is connecting, waiting, or fails to load a game?
 - Should a game be automatically recorded at the end of a live game? 
 
-
-### Controls
-TODO
 
 ## Record Cross-Team Dependencies
 TODO
