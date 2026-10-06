@@ -57,9 +57,36 @@ PixiJS supports images in the following formats:
 
 
 ## Assets and Layering
-## Review Viewer Modes and Controls
-## Record Cross-Team Dependencies
 
+### Assets 
+- `await Assets.load(path)` loads a texture. The result is cached.
+- Loading the same path again returns the same object (cheap to call repeatedly).
+- `Assets.get(key)` reads from the cache without loading.
+- Aliases: `Assets.load({ alias, src })`, then `Assets.get(alias)`.
+- `Assets.unload(path)` frees memory.
+- Formats: png, jpg, webp, mp4/webm, sprite sheets, bitmap and web fonts, JSON, basis/ktx2.
+- Manifests and bundles are set up with `Assets.init()`. Useful for loading all of a game's assets at setup, which matches the Viewer's "receive all assets before rendering" requirement.
+
+### Layering
+- A Container groups display objects. Use `addChild`, `addChildAt`, `removeChild`, `removeChildAt`, `removeChildren`.
+- `zIndex` sets draw order among siblings. Set `container.sortableChildren = true` to apply it, and call `sortChildren()` after changing it manually.
+- `reparentChild` moves a child to another container and keeps its hierarchy position.
+- Sorting many children every frame is expensive. Set `zIndex` ONLY when needed. Try to keep layers in separate containers.
+
+
+## Review Viewer Modes and Controls
+### Viewer Modes
+| Mode | Purpose |
+|---|---|
+| Live Viewer (also called Standard Viewer) | Watch a game as it runs. Useful to test code against the host's agent. Admins can watch any game. |
+| Recording (Playback) Viewer | Replay a finished game from a recording. Useful for debugging. |
+| Competition mode (PvP) | Not a viewing mode. Nothing renders, the user sees a loading screen while code runs. Then the user downloads the action list and loads it into the Playback Viewer. |
+
+### Controls
+TODO
+
+## Record Cross-Team Dependencies
+TODO
 
 Sources:
 https://waelyasmina.net/articles/pixi-js-tutorial-for-complete-beginners/
