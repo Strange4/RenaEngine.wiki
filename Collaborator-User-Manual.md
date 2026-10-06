@@ -76,11 +76,7 @@ PixiJS supports images in the following formats:
 
 ## Review Viewer Modes and Controls
 ### Viewer Modes
-| Mode | Purpose |
-|---|---|
-| Live Viewer (also called Standard Viewer) | Watch a game as it runs. Useful to test code against the host's agent. Admins can watch any game. |
-| Recording (Playback) Viewer | Replay a finished game from a recording. Useful for debugging. |
-| Competition mode (PvP) | Not a viewing mode. Nothing renders, the user sees a loading screen while code runs. Then the user downloads the action list and loads it into the Playback Viewer. |
+TODO
 
 ### Controls
 TODO
