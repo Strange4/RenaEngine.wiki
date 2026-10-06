@@ -50,7 +50,10 @@ Action items: <bullet points on what you will do, ideally linked to issues>
 <br>
 
 **Note taker**: JenLys
+
 <br>
+
+**Link to meeting recording (1h)**: https://drive.google.com/file/d/1rNbq-Whj2HDKc0D_fz0x8halgO7g9gyn/view?usp=sharing <br>
 
 **Notes**:
 - If we are working on a big feature, we need to inform Adamin advance such that he can have enough time to review
