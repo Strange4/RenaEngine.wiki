@@ -41,3 +41,43 @@ Action items: <bullet points on what you will do, ideally linked to issues>
 - Split the discord & project workload into teams.
 - Communicate amongst sub-teams & create user stories for future workload.
 - Create Epic 0 for setup.
+
+### Meeting #2: Stakeholder approval of Iteration 1 & Game Ideas
+**Attendance**: CanadianMaple-Syrup, YehJordan, Dopyo, JenLys,  Strange4, kcrri, Adam (CGD's president and our stakeholder)
+<br> 
+
+**Absent**:  Marian-Hristov, nicolas-zampieri, SacciadisG, lucaieraci, DallaliRim, benjaminsunliu
+<br>
+
+**Note taker**: JenLys
+<br>
+
+**Notes**:
+- If we are working on a big feature, we need to inform Adamin advance such that he can have enough time to review
+- In Projects create a Stakeholder Review column: pass any issue regarding a new feature, UI, big change for Adam to review it before it gets merged (no need to add small things, setups etc-- only important stuff for cgd to see)
+- Adam will look over our issues and US and tag them "stakeholder approved"
+- For the November Release we will code the **BattleShip **game in order to test out our engine.
+    * When you spawn ships it must be fully on the grid (putting objects on the map)--- make it into a spawn function that can put them on the map
+    * Ships cannot stack on top of each other (putting objects on the map)
+    * Shots cannot be fired outside of the grid, can't hit the same place twice, We need to know if it's a hit or a miss
+    * Need to keep track of the # of ships left in the game (to determine the winner)
+    * Need to ensure object destruction once hit
+
+- The second game will be the Ship Fish Sea thing with the boats and resources.
+- To be better prepared for it, research: Frostpunk, World of Warcraft 3, and Age of Empires
+    * The game will have 3 unit types the user will interact with: plunder, booze&food, and supplies. 
+    * The player gets plunder whenever they raid a ship
+    * To build a new ship the user needs to use # of booze&food and # of supplies units (quantities tbd)
+    * We will have roaming AI ships filled with resources (the 3 unit types) that the users could attack to obtain. The AI roaming ships will vary in size (i.e. one carries more resources than the other)
+    * Adam approves of the idea and the rest of the info about the game (found under [Game Ideas](url))
+
+- The play testers won't be strict. They will just ensure that the engine works and that the game functions as intended (Release 1 -> BattleShip). Do not focus on the UI and the Music yet
+- Adam wants to see a game forming by November. We need to start seeing the engine + the game elements inside as we are working (e.g. you make a 2d tile system--> next you start putting stuff on the map)
+
+- The second game will be more complex as it contains movement. Make sure that all works well for Release 1 to keep going forward
+
+**Action items**: 
+- Work on divided tasks
+- Create Stakeholder Review Column in Projects
+- Research the listed games above (Frostpunk, World of Warcraft 3, and Age of Empires)
+- Work on Battleship game to have it ready (no UI/ music-- just logic + seeing the thing work) by NOVEMBER 16
