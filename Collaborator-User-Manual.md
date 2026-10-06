@@ -7,6 +7,54 @@ Enter the following commands in the terminal => <br>
 To create a JSON file (if there is none): npm init -y <br>
 npm install pixi.js
 
+The project will have the following structure:
+<img width="944" height="350" alt="image" src="https://github.com/user-attachments/assets/161d0e2e-5dbc-485d-b561-a5902ed8a192" />
+
+
+
+The renderable.ts file will contain interfaces that are like contracts between the game server and the viewer. The renderable.ts file should contain the following:
+
+`export enum RenderableType {`
+  `MAP = "MAP",`
+  `OBJECT = "OBJECT",`
+  `DECORATION = "DECORATION",`
+`}`
+
+`export interface Renderable {`
+  `id: string;`
+  `position: [number, number];`
+  `assetPath: string;`
+  `size: [number, number];`
+  `type: RenderableType;`
+  `layer: number;`
+`}`
+
+`export interface RenderableChange {`
+  `index: number;`
+  `changes: Renderable[];`
+`}`
+
+
+`export interface ViewerSetup {`
+ `// TBD`
+`}`
+
+The PixiCanvas.tsx file serves as a mount fro PixiJS. We want to have a Canvas element that will be the game rendering screen. 
+
+The following are important imports:
+` import { useEffect, useRef } from "react";`
+ `import * as PIXI from "pixi.js"; `
+
+
+And it must export the PixiCanvas function:
+
+`export default function PixiCanvas({ width, height }: PixiCanvasProps) { `
+`…`
+ `}`
+
+
+Then, the LiveViewer.tsx page imports the Canvas in order to render the game in the latter. PixiJS works well alongside React, meaning that anything outside the Canvas element is React’s(or Next.js) domain of control. Feel free to personalize the page.
+
 ## Application and Sprites
 
 ### **Application** 
