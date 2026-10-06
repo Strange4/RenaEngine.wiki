@@ -69,7 +69,7 @@ Action items: <bullet points on what you will do, ideally linked to issues>
     * The player gets plunder whenever they raid a ship
     * To build a new ship the user needs to use # of booze&food and # of supplies units (quantities tbd)
     * We will have roaming AI ships filled with resources (the 3 unit types) that the users could attack to obtain. The AI roaming ships will vary in size (i.e. one carries more resources than the other)
-    * Adam approves of the idea and the rest of the info about the game (found under [Game Ideas](url))
+    * Adam approves of the idea and the rest of the info about the game (found under [Game Ideas](https://github.com/Strange4/RenaEngine/wiki/Game-Ideas))
 
 - The play testers won't be strict. They will just ensure that the engine works and that the game functions as intended (Release 1 -> BattleShip). Do not focus on the UI and the Music yet
 - Adam wants to see a game forming by November. We need to start seeing the engine + the game elements inside as we are working (e.g. you make a 2d tile system--> next you start putting stuff on the map)
