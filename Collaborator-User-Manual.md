@@ -58,7 +58,7 @@ And it must export the PixiCanvas function:
 export default function PixiCanvas({ width, height }: PixiCanvasProps) { 
 …
 }
-
+```
 
 Then, the LiveViewer.tsx page imports the Canvas in order to render the game in the latter. PixiJS works well alongside React, meaning that anything outside the Canvas element is React’s(or Next.js) domain of control. Feel free to personalize the page.
 
