@@ -19,6 +19,8 @@
 
 **[[Release Planning]]**
 
+**[[Release Notes]]**
+
 **[[Technical Implementation]]**
 
 
