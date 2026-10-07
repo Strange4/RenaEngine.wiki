@@ -39,8 +39,8 @@ To ensure a smoother execution in Iteration 2, the team will establish clear tas
 - Made short prototype demo of a subpar MVP for researching technologies
 
 #### @kcrri
-- Scaffolded website with Next.js, TypeScript and React as a backend-for-frontend, per the wiki.
-- Implemented preliminary website authentication logic: format validation, role detection, session cookies (user tokens), and placeholder routes and pages.
+- Scaffolded website with Next.js, TypeScript and React as a backend-for-frontend, per the wiki
+- Implemented preliminary website authentication logic: format validation, role detection, session cookies (user tokens), and placeholder routes and pages
 
 #### @JenLys
 - Served as the main contact with the stakeholder (CGD)
@@ -58,7 +58,7 @@ To ensure a smoother execution in Iteration 2, the team will establish clear tas
 - Researched the tech stack that team-viewer will be using for the Game Viewer (i.e. PixiJS)
 
 #### @YehJordan
-- Wrote documentation & aided in proper wiki setup for Game Viewer related pages.
+- Wrote documentation & aided in proper wiki setup for Game Viewer related pages
 - Co-authored the Live Viewer setup 
 - Researched the tech stack that team-viewer will be using for the Game Viewer (i.e. PixiJS)
 
@@ -69,7 +69,30 @@ To ensure a smoother execution in Iteration 2, the team will establish clear tas
 - Outlined & wrote starting user personas
 - Helped organize wiki & update README.md
 - Provided quick & detailed PR reviews & comments
-- Pair-programming with @CanadianMaple-Syrup & co-authored commits
+- Pair-programming with @CanadianMaple-Syrup & co-authored commits for team-server
+
+#### @Marian-Hristov 
+- Outlined, designed and wrote documentation for the Game Server
+- Co-authored the Game Server setup
+- Wrote & set Game Server related User stories (3.1, 3.2, 3.3)
+
+#### @benjaminsunliu 
+- Planned the tentative backlog of the Game Viewer for this release
+- Outlined & created issues & tasks for the first epic of the Game Viewer
+- Added baseline setup page for the Live Viewer & added PixiJs setup
+- Outlined & wrote documentation for the Game viewer & Pixijs
+- Researched the tech stack that team-viewer will be using for the Game Viewer (i.e. PixiJS)
+- Peer-reviewed project documentation & wiki pages
+
+#### @CanadianMaple-Syrup 
+- Co-authored the Game Server setup
+- Outlined & setup reusable issue templates 
+- Outlined & setup project board workflows
+- Outlined & set several epics & user stories (setup & sub-parts)
+
+#### @lucaieraci 
+- TBD
+
 
 
 #### Generated Release Notes
