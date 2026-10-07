@@ -2,13 +2,13 @@
 
 ## Overall summary
 
-Max four sentence paragraph describing main achievements.
+Max four sentence paragraph describing main achievements. [TODO]
 
 ## Velocity and Contractor Estimate
 
-Did you accomplish what you thought you would? What slipped? Was anything done early?
+Did you accomplish what you thought you would? What slipped? Was anything done early? [TODO]
 
-Estimate how much you would charge the stakeholder for this iteration
+Estimate how much you would charge the stakeholder for this iteration [TODO]
 
 ## Retrospective
 
@@ -56,6 +56,20 @@ To ensure a smoother execution in Iteration 2, the team will establish clear tas
 - Wrote documentation & added findings for the collaborator user manual
 - Co-authored the Live Viewer setup 
 - Researched the tech stack that team-viewer will be using for the Game Viewer (i.e. PixiJS)
+
+#### @YehJordan
+- Wrote documentation & aided in proper wiki setup for Game Viewer related pages.
+- Co-authored the Live Viewer setup 
+- Researched the tech stack that team-viewer will be using for the Game Viewer (i.e. PixiJS)
+
+#### @Dopyo
+- Helped brainstorm game ideas to test the project
+- Wrote meeting notes
+- Outlined & set user stories for project wiki & documentation (Epic 5 & related user stories)
+- Outlined & wrote starting user personas
+- Helped organize wiki & update README.md
+- Provided quick & detailed PR reviews & comments
+- Pair-programming with @CanadianMaple-Syrup & co-authored commits
 
 
 #### Generated Release Notes
