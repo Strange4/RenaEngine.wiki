@@ -2,7 +2,7 @@
 
 ## Overall summary
 
-In Iteration 1, the team established project requirements, organized the wiki, and laid out foundational architectural documentation and repository structures. We divided into three specialized sub-teams—focusing on the Game Server, Game Viewer, and Interaction Website, alongside a dedicated game design team for test games to the project. Each sub-team successfully defined its user stories for the upcoming release and implemented baseline boilerplate setups for their respective components. This iteration successfully laid the groundwork for all teams to hit the ground running for full feature implementation in Iteration 2.
+In Iteration 1, the team established project requirements, organized the wiki, and laid out foundational architectural documentation and repository structures. We divided into three specialized sub-teams, focusing on the Game Server, Game Viewer, and Interaction Website, alongside a dedicated game design team for test games to the project. Each sub-team successfully defined its user stories for the upcoming release and implemented baseline boilerplate setups for their respective components. This iteration successfully laid the groundwork for all teams to hit the ground running for full feature implementation in Iteration 2.
 
 ## Velocity and Contractor Estimate
 
