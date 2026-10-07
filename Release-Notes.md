@@ -2,22 +2,22 @@
 
 ## Overall summary
 
-In Iteration 1, the team established project requirements, organized the wiki, and laid out foundational architectural documentation and repository structures. We divided into three specialized sub-teams—focusing on the Game Server, Game Viewer, and Interaction Website—alongside dedicated game design planning for test games. Each sub-team successfully defined its user stories for the upcoming release and implemented baseline boilerplate setups for their respective components. This foundational work successfully prepares all teams to hit the ground running for full feature implementation in Iteration 2.
+In Iteration 1, the team established project requirements, organized the wiki, and laid out foundational architectural documentation and repository structures. We divided into three specialized sub-teams—focusing on the Game Server, Game Viewer, and Interaction Website, alongside a dedicated game design team for test games to the project. Each sub-team successfully defined its user stories for the upcoming release and implemented baseline boilerplate setups for their respective components. This iteration successfully laid the groundwork for all teams to hit the ground running for full feature implementation in Iteration 2.
 
 ## Velocity and Contractor Estimate
 
-Overall, we accomplished what we set out to achieve for this iteration: defining core system architecture, establishing team roles and workflows, and setting up working boilerplate code across all project components. Because architectural planning and stakeholder approvals required significant upfront effort, task breakdown and team assignments happened later than ideal; however, all core objectives were met by the end of the sprint. Nothing was formally slipped to future releases, though implementation momentum will scale up significantly in Iteration 2.
+Overall, we accomplished what we set out to achieve for this iteration: defining core system architecture, establishing team roles and workflows, and setting up working boilerplate code across all project components. Because architectural planning and stakeholder approvals required significant upfront effort, task breakdown and team assignments happened later than expected. However, all core objectives were met by the end of the sprint. Nothing was formally slipped to future iterations, though implementation momentum will scale up significantly in Iteration 2. Since issues and tasks were assigned this iteration, there is no associated velocity, as there were no story points from which to calculate the sprint's velocity.
 
 **Contractor Estimate:**
-* **Total Team Effort:** ~144 hours (12 team members × ~12 hours average covering setup, requirements, architecture, and onboarding)
-* **Standard Canadian Startup Agency Rate:** $95 CAD / hour (competitive blended agency rate for Canadian tech startups)
-* **Total Estimated Charge:** **$13,680 CAD**
+* **Total Team Effort:** ~144 hours (12 team members × ~12 hours average covering setup, requirements, architecture, and design planning)
+* **Standard Canadian Startup Agency Rate:** $70 CAD / hour (blended agency rate for Canadian tech startups, discounted to provide competitive edge)
+* **Total Estimated Charge:** **$10,080 CAD**
 
 ## Retrospective
 
 ### What went well?
 
-Communication inside teams was strong. Most people said this. Team members were responsive, especially when @-mentioned. People were keen to help each other. The sub-team structure was a great idea, and seems to be working great, from the start. Splitting into 3 sub-teams of 4 let us work in parallel, and the teams organised themselves and worked independently.
+Communication inside teams was strong. Most people said this. Team members were responsive, especially when @-mentioned. People were keen to help each other. The sub-team structure was a great idea, and seems to be working great, from the start. Splitting into 3 sub-teams of 4 let us work in parallel, and the teams organized themselves and worked independently.
 PRs and reviews went smoothly. Reviews were quick and gave useful comments, and commits and PRs moved without much friction.
 The repo, the boilerplate (website, game server, container) and the issues were all set up nicely, such that it's easier to build upon them in the next iteration.
 
