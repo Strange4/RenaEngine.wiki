@@ -40,7 +40,8 @@ To ensure a smoother execution in Iteration 2, the team will establish clear tas
 
 #### @kcrri
 - Scaffolded website with Next.js, TypeScript and React as a backend-for-frontend, per the wiki
-- Implemented preliminary website authentication logic: format validation, role detection, session cookies (user tokens), and placeholder routes and pages
+- Implemented preliminary interaction website authentication logic: format validation, role detection, session cookies (user tokens)
+- Implemented placeholder routes and basic pages for the interaction website, for quicker building in the next iteration
 
 #### @JenLys
 - Served as the main contact with the stakeholder (CGD)
