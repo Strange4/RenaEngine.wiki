@@ -2,13 +2,16 @@
 
 ## Overall summary
 
-Max four sentence paragraph describing main achievements. [TODO]
+In Iteration 1, the team established project requirements, organized the wiki, and laid out foundational architectural documentation and repository structures. We divided into three specialized sub-teams—focusing on the Game Server, Game Viewer, and Interaction Website—alongside dedicated game design planning for test games. Each sub-team successfully defined its user stories for the upcoming release and implemented baseline boilerplate setups for their respective components. This foundational work successfully prepares all teams to hit the ground running for full feature implementation in Iteration 2.
 
 ## Velocity and Contractor Estimate
 
-Did you accomplish what you thought you would? What slipped? Was anything done early? [TODO]
+Overall, we accomplished what we set out to achieve for this iteration: defining core system architecture, establishing team roles and workflows, and setting up working boilerplate code across all project components. Because architectural planning and stakeholder approvals required significant upfront effort, task breakdown and team assignments happened later than ideal; however, all core objectives were met by the end of the sprint. Nothing was formally slipped to future releases, though implementation momentum will scale up significantly in Iteration 2.
 
-Estimate how much you would charge the stakeholder for this iteration [TODO]
+**Contractor Estimate:**
+* **Total Team Effort:** ~144 hours (12 team members × ~12 hours average covering setup, requirements, architecture, and onboarding)
+* **Standard Canadian Startup Agency Rate:** $95 CAD / hour (competitive blended agency rate for Canadian tech startups)
+* **Total Estimated Charge:** **$13,680 CAD**
 
 ## Retrospective
 
