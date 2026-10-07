@@ -91,9 +91,20 @@ To ensure a smoother execution in Iteration 2, the team will establish clear tas
 - Outlined & set several epics & user stories (setup & sub-parts)
 
 #### @lucaieraci 
-- TBD
+- Designed & co-authored the interaction website setup (basic placeholder routes, auth and logic)
+- Discussed & co-authored interaction website testing (Jest) setup
+- Fixed folder structure on existing website setup code to meet cross-teams demands between website & game-viewer teams.
 
+#### @nicolas-zampieri 
+- Designed & co-authored the interaction website setup (basic placeholder routes, auth and logic)
+- Discussed & co-authored interaction website testing (Jest) setup
 
+#### @SacciadisG
+- Designed & co-authored the interaction website setup (basic placeholder routes, auth and logic)
+- Discussed & co-authored interaction website testing (Jest) setup
+- Outlined & set user stories for interaction website (Epic 1, US 1.1, 1.2, 1.3, 1.4, 1.5) and associated tasks
+- Took meeting notes for team-wide group meeting (and meeting minutes)
+- Wrote iteration 1 notes
 
 #### Generated Release Notes
 ```markdown
