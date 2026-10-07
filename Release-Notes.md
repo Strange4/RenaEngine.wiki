@@ -1,0 +1,61 @@
+# Iteration 1
+
+## Overall summary
+
+Max four sentence paragraph describing main achievements.
+
+## Velocity and Contractor Estimate
+
+Did you accomplish what you thought you would? What slipped? Was anything done early?
+
+Estimate how much you would charge the stakeholder for this iteration
+
+## Retrospective
+
+### What went well?
+
+Communication inside teams was strong. Most people said this. Team members were responsive, especially when @-mentioned. People were keen to help each other. The sub-team structure was a great idea, and seems to be working great, from the start. Splitting into 3 sub-teams of 4 let us work in parallel, and the teams organised themselves and worked independently.
+PRs and reviews went smoothly. Reviews were quick and gave useful comments, and commits and PRs moved without much friction.
+The repo, the boilerplate (website, game server, container) and the issues were all set up nicely, such that it's easier to build upon them in the next iteration.
+
+### What went wrong?
+
+Though communication inside teams was strong, communication between sub-teams was weak. Teams didn't always know what the others were doing, which makes it hard to plan the parts that depend on each other. This was addressed verbally and will be addressed moving forward.
+Tasks were split and assigned later than desired. Wiki tasks were included in this. The meeting to split teams and plan next steps was delayed, partly because the stakeholders and the professor had to approve the project first, so the end of the iteration was rushed. 
+Architecture and docs were a bottleneck; proper planning is crucial, but led to delays before teams could hit the ground running. Everything had to be defined before work could start.
+Moreover, some details still need to be made routine for the team: the issue workflow and the commit rules still need to be followed consistently.
+
+### What improvements did/will you make?
+
+To ensure a smoother execution in Iteration 2, the team will establish clear task ownership during initial sprint planning, assigning every task a designated owner from day one. Weekly sub-team meetings will be implemented to ensure team members are all up to date of their members' progress and delays, and immediate sync calls will be had whenever blockers arise. Beyond that, detailed system design diagrams, API contracts, and data formats will be finalized early in the cycle to ensure clear design, while larger ideation and documentation tasks will be broken down for bigger collaboration efforts. Finally, team members will maintain steady momentum by immediately flagging delays within their sub-teams and strictly adhering to established issue workflows and commit guidelines throughout the iteration.
+
+## Breakdown by individual
+
+#### @Strange4
+- Created and designed software architecture
+- Researched libraries, frameworks and infrastructure requirements
+- Created initial design for game design idea for release 2 game
+- Started work on SDK Generation
+- Made short prototype demo of a subpar MVP for researching technologies
+
+
+#### Generated Release Notes
+```markdown
+## What's Changed
+* Update README.md by @JenLys in https://github.com/Strange4/RenaEngine/pull/1
+* Update issue templates by @CanadianMaple-Syrup in https://github.com/Strange4/RenaEngine/pull/2
+* Added link to project board and wiki TOC by @Dopyo in https://github.com/Strange4/RenaEngine/pull/33
+* 31 011   setup boilerplate game server code by @CanadianMaple-Syrup in https://github.com/Strange4/RenaEngine/pull/35
+* 32 012   setup container for game server by @CanadianMaple-Syrup in https://github.com/Strange4/RenaEngine/pull/39
+* 19 0.2 initialize website with Next.js and TypeScript by @kcrri in https://github.com/Strange4/RenaEngine/pull/42
+* Setup Game Viewer Page by @benjaminsunliu in https://github.com/Strange4/RenaEngine/pull/65
+
+## New Contributors
+* @JenLys made their first contribution in https://github.com/Strange4/RenaEngine/pull/1
+* @CanadianMaple-Syrup made their first contribution in https://github.com/Strange4/RenaEngine/pull/2
+* @Dopyo made their first contribution in https://github.com/Strange4/RenaEngine/pull/33
+* @kcrri made their first contribution in https://github.com/Strange4/RenaEngine/pull/42
+* @benjaminsunliu made their first contribution in https://github.com/Strange4/RenaEngine/pull/65
+
+**Full Changelog**: https://github.com/Strange4/RenaEngine/commits/Iteration1
+```
