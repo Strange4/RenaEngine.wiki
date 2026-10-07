@@ -38,6 +38,25 @@ To ensure a smoother execution in Iteration 2, the team will establish clear tas
 - Started work on SDK Generation
 - Made short prototype demo of a subpar MVP for researching technologies
 
+#### @kcrri
+- Scaffolded website with Next.js, TypeScript and React as a backend-for-frontend, per the wiki.
+- Implemented preliminary website authentication logic: format validation, role detection, session cookies (user tokens), and placeholder routes and pages.
+
+#### @JenLys
+- Served as the main contact with the stakeholder (CGD)
+- Ensured that all legal documents were completed
+- Organized and attended meetings with CGD (stakeholder approval meeting), and took meeting notes
+- Wrote documentation for the collaborator user manual
+- Co-authored the Live Viewer setup 
+- Helped in overall repo wiki organization: added the "Diversity statement" and ensured the wiki contains all required pages & sections.
+- Researched the tech stack that team-viewer will be using for the Game Viewer (i.e. PixiJS)
+
+#### @DallaliRim
+- Outlined & set team-viewer's user stories for the Game Viewer Epic [#6]
+- Wrote documentation & added findings for the collaborator user manual
+- Co-authored the Live Viewer setup 
+- Researched the tech stack that team-viewer will be using for the Game Viewer (i.e. PixiJS)
+
 
 #### Generated Release Notes
 ```markdown
