@@ -70,7 +70,7 @@ To ensure a smoother execution in Iteration 2, the team will establish clear tas
 - Helped brainstorm game ideas to test the project
 - Wrote meeting notes
 - Outlined & set user stories for project wiki & documentation (Epic 5 & related user stories)
-- Outlined & wrote starting user personas
+- Outlined & wrote 3 user personas
 - Helped organize wiki & update README.md
 - Provided quick & detailed PR reviews & comments
 - Co-authored the Game Server setup
