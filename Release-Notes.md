@@ -73,7 +73,7 @@ To ensure a smoother execution in Iteration 2, the team will establish clear tas
 - Outlined & wrote starting user personas
 - Helped organize wiki & update README.md
 - Provided quick & detailed PR reviews & comments
-- Pair-programming with @CanadianMaple-Syrup & co-authored commits for team-server
+- Co-authored the Game Server setup
 
 #### @Marian-Hristov 
 - Outlined, designed and wrote documentation for the Game Server
