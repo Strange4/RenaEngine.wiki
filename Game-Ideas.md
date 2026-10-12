@@ -3,6 +3,15 @@
 # BattleShip
 
 We want to make battleship as the first game.
+- Win condition: sink all of the opponent's ships
+- A ship is sunk when all of its occupied grids are shot
+- Each player has 5 total ships of different dimensions: [1x5], [1x4], [1x3], [1x3], [1x2]
+- Before the game starts, each player places all their ships on their [10x10] grid without overlaps
+- Each turn, the current turn player calls a coordinate on the opponents grid to be shot
+- If a shot hits a grid occupied by a ship, the player is informed of a 'Hit'. Else, it is a 'Miss'
+- If a ship is sunk, the player is informed of it
+
+https://www.hasbro.com/common/instruct/battleship.pdf
 
 # Out Fish The Sea
 
