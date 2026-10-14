@@ -7,8 +7,8 @@ Notes: <bullet points><br>
 Action items: <bullet points on what you will do, ideally linked to issues>
 
 ***
-### Meeting #1: Team Division Presentation & Team Sync
-**Attendance**: DallaliRim, YehJordan, benjaminsunliu, JenLys
+### Meeting #1: Team Division Presentation & Team Sync (Sept. 18, 2026)
+**Attendance**: DallaliRim, YehJordan, benjaminsunliu, Nolan, JenLys
 <br> 
 
 **Absent**: NONE
@@ -31,3 +31,25 @@ Then there is a Competition mode. After the user submits their code, nothing wil
 **Action items**: 
 - Create a designated wiki sub-section for the documentation of PixiJS (collaborator User Manual)
 - Create discussed user stories & split tasks for Iteration 1
+
+***
+### Meeting #2: Iteration 2+3 planning (Oct. 13, 2026)
+**Attendance**: DallaliRim, YehJordan, benjaminsunliu, Nolan, JenLys
+<br> 
+
+**Absent**: NONE
+<br>
+
+**Note taker**: JenLys
+<br>
+
+**Notes**:
+* Assigned story points for remaining 2.2.# Tasks and assigned points to new Issue 2.3 tasks
+* <img width="1179" height="494" alt="image" src="https://github.com/user-attachments/assets/6969d238-25ce-4566-b1f8-2d627c8c8754" />
+*  Wait before creating 2.3.6 as it's a testing task (see screenshot above)
+*  For Release 1 we need to have a full Live Viewer (and maybe a bare bones Playback Viewer if we have enough time to advance task 2.4.1 and Issue 2.5)
+*  At the end of Iteration 3 - Beginning Iteration 4 we will see if we can start tasks for the Playback Viewer --> if we can, do the following in this order Task 2.4.1 (come back to the rest of 2.4 after (the pause, play, etc is not a priority for Release 1)) and then start Issue 2.5
+*  Whenever we use AI's help, mark that in the commit
+
+**Action items**: 
+- Each person will work on their assigned tasks for the upcoming iteration
