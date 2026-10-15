@@ -127,3 +127,26 @@ Note over S,A3: Repeat until game is over
 
 ```
 
+# SDK Generation
+
+The SDK generation will be handled for each language the same way. We describe the types in CSharp and annotate which fields need to be sent to the client.
+We generate the .proto file for the specific types. And then we generate file types and connection code for each language.
+
+```mermaid
+flowchart TD
+    Types["Define types in C#"] --> Fields["Annotate fields to send to the client"]
+    Fields --> Schema["Generate shared .proto schema"]
+    Schema --> Generation["Generate SDK for each supported language"]
+
+    Generation --> TS["TypeScript"]
+    Generation --> CS["C#"]
+    Generation --> PY["Python"]
+
+    TS --> TSFiles["Type definitions and connection code"]
+    CS --> CSFiles["Type definitions and connection code"]
+    PY --> PYFiles["Type definitions and connection code"]
+
+    TSFiles --> TSSDK["TypeScript SDK"]
+    CSFiles --> CSSDK["C# SDK"]
+    PYFiles --> PYSDK["Python SDK"]
+```
