@@ -1,5 +1,8 @@
 User manual for collaborators of Rena Engine (collaborators of our Open Source mission)
 
+# How to run it
+
+
 # PixiJS
 
 ## Setup
