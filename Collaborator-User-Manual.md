@@ -64,6 +64,11 @@ Then, the LiveViewer.tsx page imports the Canvas in order to render the game in 
 
 ## Application and Sprites
 
+## Illustration of the Position and Size logic with the 2d game grid system for Sprites:
+<img width="1964" height="1312" alt="image" src="https://github.com/user-attachments/assets/55eed754-1d21-454e-ab09-b18ac2b3c821" />
+<img width="1676" height="1146" alt="image" src="https://github.com/user-attachments/assets/468bcb5f-e58c-4cb9-8fdc-e12dc4d0e604" />
+
+
 ### **Application** 
 Using PixiJS's [**APPLICATION**](https://pixijs.com/8.x/guides/components/application) class, it is possible to set up rendering in PixiJS. It is where visual objects will be added.
 
