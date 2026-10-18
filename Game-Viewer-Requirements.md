@@ -40,13 +40,14 @@ const changes: RenderableChange[] = [
 # Definitions
 
 ```typescript
-interface Renderable {
+interface GameRenderable {
 	id: string;
 	position: [number, number];
 	assetPath: string;
 	size: [number, number];
-	type: RenderableType,
-	layer: number
+	type: RenderableType;
+	layer: number;
+        removed?: boolean;
 }
 
 enum RenderableType {
