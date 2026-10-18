@@ -1,4 +1,4 @@
-User manual for collaborators of Rena Engine (Open Source)
+User manual for collaborators of Rena Engine (collaborators of our Open Source mission)
 
 # PixiJS
 
