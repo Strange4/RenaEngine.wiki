@@ -2,9 +2,10 @@
 
 **[[Home]]**
 
-**[[Collaborator User Manual]]**
-
-**[[Participant User Manual]]**
+**[[User Manuals]]**
+*  > [[Collaborator User Manual]]
+*  > [[Participant User Manual]]
+*  > [[ Host User Manual]]
 
 **[[Game Ideas]]**
 
