@@ -42,12 +42,12 @@ const changes: RenderableChange[] = [
 ```typescript
 interface GameRenderable {
 	id: string;
-	position: [number, number];
+	position: [number, number]; //tile size
 	assetPath: string;
-	size: [number, number];
+	size: [number, number]; //tile size
 	type: RenderableType;
 	layer: number;
-        removed?: boolean;
+        removed?: boolean; //optional boolean to mark removed elements
 }
 
 enum RenderableType {
@@ -61,6 +61,9 @@ interface RenderableChange {
 	changes: Renderable[] // what changed since last index
 }
 ```
+## Illustration of the Position and Size logic with the 2d game grid system:
+<img width="1964" height="1312" alt="image" src="https://github.com/user-attachments/assets/55eed754-1d21-454e-ab09-b18ac2b3c821" />
+<img width="1676" height="1146" alt="image" src="https://github.com/user-attachments/assets/468bcb5f-e58c-4cb9-8fdc-e12dc4d0e604" />
 
 # Generic Viewer Scope
 
