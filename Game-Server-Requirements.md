@@ -127,6 +127,26 @@ Note over S,A3: Repeat until game is over
 
 ```
 
+
+# Game Implementation
+
+To allow non turn based games to be played. The game implementation done by a game developer must follow the following interface.
+
+```csharp
+public interface IGame<S, A>
+where S : class
+where A : class
+{
+	public Dictionary<string, S> OnCreate(HashSet<string> players);
+    public Dictionary<string, S> DoAction(Dictionary<string, A> playerIdToAction);
+}
+```
+
+The `OnCreate` method will be used when a game is created and the agents are known. The id's of the players will be given to the game to know which players are part of this game. The number of players in the hash set will be the amount configured by the game developer beforehand (the number of players in a game). The return type indicates which states should be sent to which agents. The agents who's state is not in the return dictionary means that they will not have a state sent to them and therefore will **not** execute and return an action (useful for turn based games).
+
+
+The `DoAction` method exposes the game to all the players to answered within the time limit and what their action was. The return type indicates which states should be sent to which agents. The agents who's state is not in the return dictionary means that they will not have a state sent to them and therefore will **not** execute and return an action (useful for turn based games).
+
 # SDK Generation
 
 The SDK generation will be handled for each language the same way. We describe the types in CSharp and annotate which fields need to be sent to the client.
@@ -150,3 +170,4 @@ flowchart TD
     CSFiles --> CSSDK["C# SDK"]
     PYFiles --> PYSDK["Python SDK"]
 ```
+
