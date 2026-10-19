@@ -1,23 +1,20 @@
-Template: <br>
-<Date> <br>
-Attendance: <people’s names><br>
-Absent: <people’s names> <br>
-Note taker: <rotate person><br>
-Notes: <bullet points><br>
-Action items: <bullet points on what you will do, ideally linked to issues>
+Template:
+Date: 
+Attendance: people’s names
+Absent: people’s names
+Note taker: rotate person
+Notes: bullet points
+Action items: bullet points on what you will do, ideally linked to issues
 
 ***
 ### Meeting #1: Game Server Architecture and Networking Discussion
 **Date**: 11:38 AM - 2:01 PM, Oct 3, 2026
 
 **Attendance**: CanadianMaple-Syrup, Dopyo, Marian-Hristov, Strange4
-<br> 
 
 **Absent**: NONE
-<br>
 
-**Note taker**: Dopyo
-<br>
+**Note taker**: @Strange4
 
 **Notes**: 
 - Three Execution Modes:
@@ -60,10 +57,28 @@ Action items: <bullet points on what you will do, ideally linked to issues>
   - Use GitHub `Co-authored-by:` commit trailers to ensure collaborative commit credit.
 
 **Action items**: 
-- Refactor and update the specification document and state-flow diagrams to accurately reflect the hybrid tick/queued-action model
-- Set up the solution structure with the core library, sample game host runner, and configure `CODEOWNERS` for the engine directory.
-- Configure GitHub Actions for automated linting, test suites, and SonarQube code coverage tracking (~80% target).
-- Remove iteration tags from high-level Epics and ensure all sub-tasks/stories for the current sprint are appropriately assigned and estimated.
-- Confirm feasibility of Docker Compose vs. lightweight container runners for managing concurrent 1v1 match instances without Kubernetes overhead.
+- Need to reconvene to assert weather the entity component system will be the one responsible for rendering the camera
 
-*AI Acknowledgement: Gemini was used to organize the meeting notes into concise bullet points for this meeting*
+---
+
+### Meeting #2: Game Viewer architecture discussion
+**Date**: 7:06 PM -  9:00 PM, Oct 18, 2026
+
+**Attendance**: CanadianMaple-Syrup, Dopyo, Marian-Hristov, Strange4
+
+**Absent**: NONE
+
+**Note taker**: @Strange4
+
+**Notes**: 
+- There may be a need to create a camera system for players to see only the part that they need to see.
+- A fog system could also be implemented but a camera system seems to be robust.
+- The entity component system would need to keep track of all renderables and send them all as well as the camera position and viewing scope to the game renderer.
+- This seemed as a good robust solution to the problem of different views in the battleship game. But proof of interest needs to be researched for other games.
+- A understanding was also reached to make the interface clear for how game developers would implement their game since it was only discussed in a meeting and not formally required in the wiki.
+
+
+**Action items**: 
+- Need to reconvene to assert weather the entity component system will be the one responsible for rendering the camera
+- Need to reconvene if a camera is needed at all
+- Add to the wiki requirements the interface of implementing a game.
