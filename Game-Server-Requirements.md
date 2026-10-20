@@ -40,9 +40,18 @@ Players will have 3 SDKs (Software Development Kits) available to them to code i
 
 A replay view of the test game will be saved, enable participants to replay the simulations at will locally.
 
-## Compiling Agents
+## Building Agents With Docker
 
-When a participant submits code as their solution, it will be built and transformed into a named docker image ready to be used. This docker image can then be instancetiated multiple times if it needs to play multiple games in parallel.
+When a participant submits code as their solution, it will be built and transformed into a named docker image ready to be used. This docker image can then be instantiated multiple times if it needs to play multiple games in parallel.
+
+To do this, we will need to build a `DockerOrchestrator` that should:
+- Take in a .ZIP file and build a docker image for its respective language.
+- Start a container for a specific player agent and:
+	- Give an environment variable to see which game it is a part of
+	- Given environment variable to set the name of the server
+	- Create a custom bridge network for each running container and connect them with only the game-server docker container
+- Kill a container
+- Keep track of the status of a container that was started. And clean up the status after the container was killed on purpose.
 
 # Running Simulations
 
