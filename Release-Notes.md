@@ -163,44 +163,78 @@ TEXT
 ## Breakdown by individual
 
 #### @Strange4
-- TEXT
+- Created dynamic typing for typescript SDK at build time (i.e. 3.1.1)
+- Created downloadable SDK via HTTP server (i.e. 3.1.2)
+- Implemented CodeCov code coverage analysis, alongside CanadianMaple-Syrup, in the website and game server CI pipelines.
 
 #### @kcrri
-- TEXT
+- Cleaned up the login page code to make it easier to read and maintain. (#40)
+- Improved how the system checks whether the person logging in is an admin or a participant. (#41)
+- Updated the server so the website can ask who is logged in and get back their role (admin or participant) and ID. (#43)
+- Updated the website server-side to remember who is logged in, update right after login, and forget the user on logout. Also fixed a bug where old login information could briefly show the wrong user. (#44)
+- Finished the logout feature by adding a test that confirms it signs the user out properly. (#45)
+- Added automated tests for the login and logout flows.
+- Reviewed and approved teammates' changes, then merged them into the main project.
 
 #### @JenLys
-- TEXT
+- Set up Renderable type definitions for any generic game viewer. 
+- Updated & filled out several wiki docs/pages (User manual, budget, ...)
+- Served as the main contact with the stakeholder (CGD)
 
 #### @DallaliRim
-- TEXT
+- Implemented a local mock scene demo with sprites, layering so the LiveViewer can render a generic scene (#83)
+- Met with team-viewer sub-team to further discuss task breakdown & split
+- Further researched the team-viewer tech stack (specifically how to render a scene, layering, positioning and sizing)
 
 #### @YehJordan
-- TEXT
+- Implemented the rendering logic for received assets for the Live Viewer component. The live viewer can now display loaded assets and can change the size of the tiles of a game according to the parameters given to it. 
+- Met with team-viewer sub-team to further discuss task breakdown & split
+- Further researched the team-viewer tech stack (specifically how to properly render assets for the live viewer)
 
 #### @Dopyo
-- TEXT
+- Added Game models
+- Added PlayerAction, PlayerState definition, and BattleshipEnums, and function to properly handle these objects
+- Implemented Game logic class that handles ship placement logic and action turn logic (#92)
+- Designed & added tests for ship placement logic and game actions
+- Wrote Design Class Diagram for the BattleshipGame 
+- Wrote User story 3.5 and wrote task issues for them
+- Thoroughly reviewed several PRs for sonarqube setup, codecov generation & the typescript type generation
 
 #### @Marian-Hristov 
-- TEXT
+- Implemented & set up container orchestration. 
+- Ensured the orchestrator can now create containers from an image, start, stop, and delete them (task 3.2.1)
 
 #### @benjaminsunliu 
-- TEXT
+- Aided in planning & organizing the backlog; Created issues for next iterations & assigned tasks efficiently
+- Further added to the implementation of the PixiJs viewer (#79)
+- Implemented asset loading support & layer ordering for the Liveviewer (#80, #82)
+- Thoroughly reviewed PRs of the LiveViewer
 
 #### @CanadianMaple-Syrup 
-- TEXT
+- Created initial overall architecture diagrams to help illustrate the connection & communication of the project
+- Coordinated the understanding between project sub-teams
+- Ensured proper github issue workflows were followed.
+- Setup the initial CI pipeline for the game server to build, test, and analyze game server code. 
+- Implemented CodeCov code coverage analysis, alongside Strange4, in the website and game server CI pipelines.
+- Setup a separate SonarQube workflow to analyse each PR for possible code smells, and any other potentially harmful practices.
+- Thoroughly reviewed several PRs of sub-team
 
 #### @lucaieraci 
-- TEXT
+- Implemented role-based route protection for the interaction website (PR #89, merged Oct 19).
+- Added a Next.js proxy that checks the session cookie before /admin and /participant pages load.
+- Kept the page-level session checks as a second layer of protection.
+- Added a basic /access-denied page, to serve as a scaffold for #54.
+- Wrote unit tests for the redirects, the routes the proxy covers, and the access denied page.
+- Participated in PR reviews for the interaction website team (eg. kcrri's PR #77).
 
 #### @nicolas-zampieri 
-- TEXT
+- Added an admin toggle to manage features and added a /test-feature page that can be enabled or disabled to ensure proper functionality.
+- Added APIs to read and update feature settings, with admin-token protection for updates.
+- Implemented thread-safe feature storage and configurable defaults.
+- Updated Docker Compose and ensured that the website and game server work together.
 
 #### @SacciadisG
 - Implemented access denied pages & loading states for the interaction website (#54)
 - Thoroughly reviewed all of the interaction-website team's PRs
 - Took meeting notes for interaction-website (smaller) team meeting
 - Wrote Iteration 2 release notes
-
-#### Generated Release Notes
-PASTE
-```
