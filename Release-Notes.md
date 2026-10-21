@@ -130,3 +130,77 @@ To ensure a smoother execution in Iteration 2, the team will establish clear tas
 
 **Full Changelog**: https://github.com/Strange4/RenaEngine/commits/Iteration1
 ```
+
+# Iteration 2
+
+## Overall summary
+
+TEXT
+
+## Velocity and Contractor Estimate
+
+TEXT
+
+**Contractor Estimate:**
+* **Total Team Effort:** <HOURS>
+* **Standard Canadian Startup Agency Rate:** $70 CAD / hour (blended agency rate for Canadian tech startups, discounted to provide competitive edge)
+* **Total Estimated Charge:** <AMOUNT>
+
+## Retrospective
+
+### What went well?
+
+TEXT
+
+### What went wrong?
+
+TEXT
+
+### What improvements did/will you make?
+
+TEXT
+
+## Breakdown by individual
+
+#### @Strange4
+- TEXT
+
+#### @kcrri
+- TEXT
+
+#### @JenLys
+- TEXT
+
+#### @DallaliRim
+- TEXT
+
+#### @YehJordan
+- TEXT
+
+#### @Dopyo
+- TEXT
+
+#### @Marian-Hristov 
+- TEXT
+
+#### @benjaminsunliu 
+- TEXT
+
+#### @CanadianMaple-Syrup 
+- TEXT
+
+#### @lucaieraci 
+- TEXT
+
+#### @nicolas-zampieri 
+- TEXT
+
+#### @SacciadisG
+- Implemented access denied pages & loading states for the interaction website (#54)
+- Thoroughly reviewed all of the interaction-website team's PRs
+- Took meeting notes for interaction-website (smaller) team meeting
+- Wrote Iteration 2 release notes
+
+#### Generated Release Notes
+PASTE
+```
