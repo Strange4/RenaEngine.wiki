@@ -151,11 +151,11 @@ Total Estimated Charge: $13,440 CAD
 
 ### What went well?
 
-Communication and autonomy within individual sub-teams remained strong throughout the sprint, enabling members to take direct ownership of complex features like SDK generation and authentication state handling. Splitting large epics into smaller, focused tasks allowed development to proceed concurrently and be merged incrementally. When cross-team questions arose, sub-team leads stepped up to provide clear architectural guidance and maintain alignment. Direct collaboration with the project stakeholder also helped refine the engine's long-term vision, while the integration of automated CI tools like SonarQube and CodeCov significantly reinforced overall code quality.
+Communication and autonomy within individual sub-teams remained strong throughout the sprint, enabling members to take direct ownership of complex features like SDK generation and authentication state handling. Splitting large epics into smaller, focused tasks allowed development to proceed concurrently and be merged incrementally. When cross-team questions arose, sub-team leads stepped up to provide guidance and maintain alignment. Direct collaboration with the project stakeholder also helped refine the engine's long-term vision, while the integration of automated CI tools like SonarQube and CodeCov significantly reinforced overall code quality.
 
 ### What went wrong?
 
-Sprint planning and task distribution occurred later than desired, leaving some members uncertain about their specific workloads until mid-iteration. Pull request reviews frequently stalled or piled up near the end of the sprint, creating unnecessary pressure before release deadlines. Sequential task dependencies caused temporary work blocks, and infrequent merges from the main branch led to frustrating merge conflicts. Furthermore, several architectural edge-cases deferred in previous sprints re-emerged as active blockers during implementation, and delay in closing completed issues resulted in misleading overdue flags on project boards.
+Sprint planning and task distribution occurred later than desired, leaving some members uncertain about their specific workloads until mid-iteration. Pull request reviews frequently stalled or piled up near the end of the sprint, creating unnecessary pressure before release deadlines. Sequential task dependencies caused temporary work blocks, and infrequent merges from the main branch led to a handful of merge conflicts. Furthermore, several architectural edge-cases deferred in previous sprints re-emerged as active blockers during implementation.
 
 ### What improvements did/will you make?
 
