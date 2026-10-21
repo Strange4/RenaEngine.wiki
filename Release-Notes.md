@@ -135,30 +135,33 @@ To ensure a smoother execution in Iteration 2, the team will establish clear tas
 
 ## Overall summary
 
-TEXT
+In Iteration 2, the team successfully transitioned from initial repository setup to core feature delivery across the Game Server, Game Viewer, and Interaction Website components. Key accomplishments included launching automated SDK generation, container orchestration pipelines, generic scene rendering with PixiJS, and complete end-to-end user authentication and authorization. Additionally, the team integrated CodeCov and SonarQube into continuous integration workflows while finalizing user documentation and aligning directly with the project stakeholder. This iteration established cross-component contracts and built a solid, testable foundation ready for Release 1 testing.
 
 ## Velocity and Contractor Estimate
 
-TEXT
+The team maintained strong momentum throughout Iteration 2, successfully fulfilling all primary feature objectives and integrating sub-team deliverables ahead of scheduled stakeholder testing. Despite minor friction caused by team vacations, dependent task blockers, and late pull request reviews, team members adapted effectively and met all core sprint commitments on time.
 
-**Contractor Estimate:**
-* **Total Team Effort:** <HOURS>
-* **Standard Canadian Startup Agency Rate:** $70 CAD / hour (blended agency rate for Canadian tech startups, discounted to provide competitive edge)
-* **Total Estimated Charge:** <AMOUNT>
+Contractor Estimate:
+
+Total Team Effort: ~192 hours (12 team members × ~16 hours average covering core feature implementation, CI/CD integration, SDK generation, rendering logic, auth flows, and cross-team meetings)
+Standard Canadian Startup Agency Rate: $70 CAD / hour (blended agency rate for Canadian tech startups, discounted to provide competitive edge)
+Total Estimated Charge: $13,440 CAD
 
 ## Retrospective
 
 ### What went well?
 
-TEXT
+Communication and autonomy within individual sub-teams remained strong throughout the sprint, enabling members to take direct ownership of complex features like SDK generation and authentication state handling. Splitting large epics into smaller, focused tasks allowed development to proceed concurrently and be merged incrementally. When cross-team questions arose, sub-team leads stepped up to provide clear architectural guidance and maintain alignment. Direct collaboration with the project stakeholder also helped refine the engine's long-term vision, while the integration of automated CI tools like SonarQube and CodeCov significantly reinforced overall code quality.
 
 ### What went wrong?
 
-TEXT
+Sprint planning and task distribution occurred later than desired, leaving some members uncertain about their specific workloads until mid-iteration. Pull request reviews frequently stalled or piled up near the end of the sprint, creating unnecessary pressure before release deadlines. Sequential task dependencies caused temporary work blocks, and infrequent merges from the main branch led to frustrating merge conflicts. Furthermore, several architectural edge-cases deferred in previous sprints re-emerged as active blockers during implementation, and delay in closing completed issues resulted in misleading overdue flags on project boards.
 
 ### What improvements did/will you make?
 
-TEXT
+Building on the retro action items identified in Iteration 1, the team successfully put several key improvements into practice during Iteration 2. We established regular weekly sub-team syncs to track member progress, held calls whenever blockers arose, and engaged with the stakeholder to establish clear scope expectations. Moving forward into Iteration 3, the team will focus on several operational refinements to better streamline delivery:
+
+First, team members will establish task assignments and map out dependencies during planning at the very start of the sprint so everyone has clear task ownership from day one. Moreover, developers will open draft pull requests early in the cycle and maintain a steady daily review cadence to prevent late-sprint bottlenecks. Finally, team members will regularly merge main into active feature branches to avoid merge conflicts and promptly close completed issues to maintain accurate project board tracking.
 
 ## Breakdown by individual
 
