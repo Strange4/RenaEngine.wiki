@@ -34,3 +34,25 @@ Server-->>-Website: OK/NOT OK
 
 ```
 
+
+## Role-Based Route Protection
+
+Requests to `/admin` and `/participant` (and any page nested under them) pass through the Next.js proxy (`website/src/proxy.ts`) before the page renders. The proxy reads the `session_token` cookie and redirects based on the role in the token. Each page then checks the session again with `getSession()` as a second layer. Pages outside these two routes (e.g. `/test-feature`) are not covered by the proxy and must check the session themselves.
+
+```mermaid
+flowchart TD
+    A["Request to /admin/* or /participant/*"] --> B["proxy.ts reads session_token cookie"]
+    B --> C{"Cookie present and<br/>token format valid?"}
+    C -- No --> L["Redirect to /login"]
+    C -- Yes --> D{"Which route?"}
+    D -- "/admin/*" --> E{"Role is admin?"}
+    E -- No --> X["Redirect to /access-denied"]
+    E -- Yes --> P["NextResponse.next()"]
+    D -- "/participant/*" --> F{"Role is admin?"}
+    F -- Yes --> H["Redirect to /admin"]
+    F -- No --> P
+    P --> G["Page calls getSession() and<br/>repeats the role check"]
+    G --> R["Page renders"]
+```
+
+> Note: the token is currently only checked for its format (`ADMIN-{password}` or `PARTICIPANT-{number}-{password}`). Verifying the password against the game server is still a TODO in the login route.
