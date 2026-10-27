@@ -45,9 +45,10 @@ interface GameRenderable {
 	position: [number, number]; //tile size
 	assetPath: string;
 	size: [number, number]; //tile size
+	rotation?: number, // 0, 90, 180, 270. Clockwise. Around the position tile
 	type: RenderableType;
-	layer: number;
-        removed?: boolean; //optional boolean to mark removed elements
+	layer: number; // higher is on top of lower. (e.g map is 0)
+	removed?: boolean; //optional boolean to mark removed elements
 }
 
 enum RenderableType {
@@ -61,6 +62,46 @@ interface RenderableChange {
 	changes: Renderable[] // what changed since last index
 }
 ```
+
+
+### Definitions explanations
+The ID is the unique identifier for a renderable. When something changes about that renderable, that unique identifier shall be used.
+
+##### Renderable change
+A change in a renderables means that *something* has changed that should be rendered. For example: 
+- a new ID that hasn't been seen before is a *new* object that must be rendered
+- An ID that already exists that has the `"removed": true` option set means that that renderable should not be shown from then forth.
+- An ID that already exists but changes in rotation or position means that object should be moved.
+- An ID that already exists but changes in asset means that it should be rendered from then on with this new different asset.
+
+##### Assets and scaling
+All assets that will be loaded **WILL** be scaled to the size of the tiles that is given in the renderable. For example: A boat that is 2x1 but the image given is a 32x32 pixel image. The image shall be stretched horizontally to fix the aspect ratio and size of the object.
+
+##### Rotation
+The origin of the rotation shall be the center of the `position` tile. For example, here is a 4x1 boat rotatated around the 90 degrees clockwise.
+
+```json
+{"index": 1, "changes": [{"id": "boat1", "position": [2,2], "assetPath": "/assets/boat.png", "size": [2,1], type: "OBJECT", layer: 1 }]}
+// Other message
+{"index": 2, "changes": [{"id": "boat1", rotation: 90 }]}
+```
+
+![[ViewerRotationExample.png]]
+##### Map
+The map information will be given as the first renderable chagne, alone. To setup the rest of the changes. All of the later positions will be given
+```json
+{
+	"index": 0,
+	[{"id": "map", "position": [0,0], "assetPath": "/assets/map.png", "size": [11,7], type: "MAP", layer: 0 }]
+}
+```
+
+The map gives crucial information about how the game is rendered. The entire map shall always be in view and should always preserver the aspect ratio. Because of these two constraints. The size of a tile in pixels is always determined dynamically when the size of the screen changes.
+
+In simple words: `const tileSize = screen_width/num_tiles;`
+
+![[ResizingViewerScreen.mp4]]
+
 ## Illustration of the Position and Size logic with the 2d game grid system:
 <img width="1964" height="1312" alt="image" src="https://github.com/user-attachments/assets/55eed754-1d21-454e-ab09-b18ac2b3c821" />
 <img width="1676" height="1146" alt="image" src="https://github.com/user-attachments/assets/468bcb5f-e58c-4cb9-8fdc-e12dc4d0e604" />
