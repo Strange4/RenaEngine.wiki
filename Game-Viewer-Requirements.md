@@ -81,9 +81,9 @@ All assets that will be loaded **WILL** be scaled to the size of the tiles that 
 The origin of the rotation shall be the center of the `position` tile. For example, here is a 4x1 boat rotatated around the 90 degrees clockwise.
 
 ```json
-{"index": 1, "changes": [{"id": "boat1", "position": [2,2], "assetPath": "/assets/boat.png", "size": [2,1], type: "OBJECT", layer: 1 }]}
+{"index": 0, "changes": [{"id": "boat1", "position": [2,2], "assetPath": "/assets/boat.png", "size": [2,1], type: "OBJECT", layer: 1 }]}
 // Other message
-{"index": 2, "changes": [{"id": "boat1", "rotation": 90 }]}
+{"index": 1, "changes": [{"id": "boat1", "rotation": 90 }]}
 ```
 
 ![Rotation Example](./assets/ViewerRotationExample.png)
