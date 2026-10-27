@@ -83,7 +83,7 @@ The origin of the rotation shall be the center of the `position` tile. For examp
 ```json
 {"index": 1, "changes": [{"id": "boat1", "position": [2,2], "assetPath": "/assets/boat.png", "size": [2,1], type: "OBJECT", layer: 1 }]}
 // Other message
-{"index": 2, "changes": [{"id": "boat1", rotation: 90 }]}
+{"index": 2, "changes": [{"id": "boat1", "rotation": 90 }]}
 ```
 
 ![Rotation Example](./assets/ViewerRotationExample.png)
