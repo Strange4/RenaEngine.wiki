@@ -86,7 +86,7 @@ The origin of the rotation shall be the center of the `position` tile. For examp
 {"index": 2, "changes": [{"id": "boat1", rotation: 90 }]}
 ```
 
-![[./assets/ViewerRotationExample.png]]
+![Rotation Example](./assets/ViewerRotationExample.png)
 ##### Map
 The map information will be given as the first renderable chagne, alone. To setup the rest of the changes. All of the later positions will be given
 ```json
@@ -100,7 +100,7 @@ The map gives crucial information about how the game is rendered. The entire map
 
 In simple words: `const tileSize = screen_width/num_tiles;`
 
-![ResizingScreen](./assets/ResizingViewerScreen.mp4)
+[[assets/ResizingViewerScreen.mp4|Resizing screen]]
 
 ## Illustration of the Position and Size logic with the 2d game grid system:
 <img width="1964" height="1312" alt="image" src="https://github.com/user-attachments/assets/55eed754-1d21-454e-ab09-b18ac2b3c821" />
