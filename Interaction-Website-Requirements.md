@@ -1,4 +1,4 @@
-The interaction website (or just website) is the one thing that allows users to cleanly interact with the Game Server. It must be able
+The interaction website (or just website) is the one thing that allows users to cleanly interact with the Game Server. Almost all interaction that users do will go through the frontend server.
 # Requirements
 - Use Typescript + React
 - Use a webserver that allows us to write custom server side logic (NextJs, Express, Fastify, or other)
@@ -56,3 +56,32 @@ flowchart TD
 ```
 
 > Note: the token is currently only checked for its format (`ADMIN-{password}` or `PARTICIPANT-{number}-{password}`). Verifying the password against the game server is still a TODO in the login route.
+
+## Registering Users
+The interaction website is the one responsible for access control to the website. Before any competition begins, the admin should register the players in order to create player tokens. Every single player will be given these tokens as their unique identifier and password to be able to authenticate and be authorized to use the interaction website.
+
+## Password based access control
+Almost every single interaction that is done with the game server (see: [[Game-Server-Requirements]]) needs to be done through interaction website server. Also called frontend-server or FE server.
+
+The interaction website is the one responsible for deciding when and what a user can do at any given time. For example, if the user wants to upload a .zip file containing their user code, the FE server decides if they can do so and identifying to the game server on who's behalf (playerID) is the player doing this.
+
+To identify that it is indeed the FE server acting on the behalf, mTLS shall be used in the handshake for all HTTPs requests.
+
+
+```mermaid
+sequenceDiagram
+
+actor Player
+
+Player ->> Website: POST /upload (using player token)
+
+alt submissions allowed
+	Website ->>+Server: POST /upload (using player token and mTLS)
+	Server -->>-Website: OK (player created/updated)
+	
+	Website -->> Player: 202 OK
+	
+else submission NOT alloweed:
+	Website -->> Player: 403 Forbidden
+end
+```
