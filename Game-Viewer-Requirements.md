@@ -100,7 +100,7 @@ The map gives crucial information about how the game is rendered. The entire map
 
 In simple words: `const tileSize = screen_width/num_tiles;`
 
-[[assets/ResizingViewerScreen.mp4|Resizing screen]]
+![Reizing Screen](./assets/ResizingViewerScreen.mp4)
 
 ## Illustration of the Position and Size logic with the 2d game grid system:
 <img width="1964" height="1312" alt="image" src="https://github.com/user-attachments/assets/55eed754-1d21-454e-ab09-b18ac2b3c821" />
