@@ -25,9 +25,11 @@ Given a list of renderables, the game viewer must display all of them using thei
 
 The game viewer must take a list of `RenderableChange`, which is a list of all the renderables that changed since the last index. Note: when there is a renderable with an id the game viewer hasn't seen before, it means that it is a new object being rendered.
 
+The game viewer must also be able to append to this list of Renderable changes a new change and be able to render the latest one whenever there is a new one.
+
 # Animation and viewing a game
 
-Given this list of `RenderableChange`s, the game viewer must animate them in the order of the indexes.[]()
+Given this list of `RenderableChange`s, the game viewer must animate them in the order of the indexes.
 
 For example, this list of changes will need to animate the player moving from 0,0 to 0,1.
 ```typescript
@@ -37,6 +39,7 @@ const changes: RenderableChange[] = [
 ]
 ```
 
+The game viewer should be able to scrub through all of these changes by going back and forward by one or many indexes. Think of a video editor but new frames can be added at the end.
 # Definitions
 
 ```typescript
@@ -110,6 +113,7 @@ https://github.com/user-attachments/assets/5086aaba-3d4c-4f99-8fc7-915b53d0c4c2
 # Generic Viewer Scope
 
 The Viewer should not contain game-specific concepts such as players, ships, or resources. It should only display the renderables it receives. For example, a Battleship game could represent its board as a map and its ships and hit markers as objects. The Game Server team will define how game state is converted and sent to the Viewer.
+
 
 # PixiJS References
 
