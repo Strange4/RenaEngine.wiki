@@ -39,7 +39,7 @@ const changes: RenderableChange[] = [
 ]
 ```
 
-The game viewer should be able to scrub through all of these changes by going back and forward by one or many indexes. Think of a video editor but new frames can be added at the end.
+The game viewer should be able to scrub through all of these changes by going back and forward by one or many indexes. Think of a video editor but new frames can be added at the end. Any changes between two frames should be animated using linear interpolation to have some smooth animation (unless the animation speed is too high).
 # Definitions
 
 ```typescript
