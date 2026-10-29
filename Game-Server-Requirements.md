@@ -53,6 +53,19 @@ To do this, we will need to build a `DockerOrchestrator` that should:
 - Kill a container
 - Keep track of the status of a container that was started. And clean up the status after the container was killed on purpose.
 
+```csharp
+// Example interface
+public interface IDockerService
+{
+    // Any of these return an error explaining why it couldn't accomplish the task if it can't.
+    public Task CreateOrReplaceImage(string playerId, string zipFilePath);
+    public Task StartContainerWithId(string playerId, string containerId);
+    public Task KillContainerWithId(string containerId);
+    public Task GetContainerStatusAndLogs(string containerId);
+}
+```
+
+
 # Running Simulations
 
 The goal is to have the simulations run separatly from the graphics. This enables to us to simply store the server and client interactions as a sequence of linear events or actions from either side. This makes the game "run" headless as we can simply refer to these saved events in order to reconstruct the session and offload the rendering to the user.
