@@ -17,7 +17,7 @@ Live Viewer:
 
 # Setup
 
-Before being to render anything, the game viewer must receive all assets, and the configuration of the viewer (tile-size, resolution, game zone vs decoration: ex. scoreboard at the top, etc.)
+Before being to render anything, the game viewer must must receive the first renderable (index 0) as the map to render the other renderables to the scale of the map. The viewer may also load and save all items in `/assets/renderables` since they are potential renderable assets.
 
 # Input Flow
 
