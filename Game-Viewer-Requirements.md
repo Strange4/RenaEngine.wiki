@@ -84,7 +84,7 @@ All assets that will be loaded **WILL** be scaled to the size of the tiles that 
 The origin of the rotation shall be the center of the `position` tile. For example, here is a 4x1 boat rotatated around the 90 degrees clockwise.
 
 ```json
-{"index": 0, "changes": [{"id": "boat1", "position": [2,2], "assetPath": "/assets/boat.png", "size": [2,1], type: "OBJECT", layer: 1 }]}
+{"index": 0, "changes": [{"id": "boat1", "position": [2,2], "assetPath": "/assets/boat.png", "size": [2,1], "type": "OBJECT", "layer": 1 }]}
 // Other message
 {"index": 1, "changes": [{"id": "boat1", "rotation": 90 }]}
 ```
@@ -96,7 +96,7 @@ The map information will be given as the first renderable chagne, alone. To setu
 ```json
 {
 	"index": 0,
-	[{"id": "map", "position": [0,0], "assetPath": "/assets/map.png", "size": [11,7], type: "MAP", layer: 0 }]
+	[{"id": "map", "position": [0,0], "assetPath": "/assets/map.png", "size": [11,7], "type": "MAP", "layer": 0 }]
 }
 ```
 
