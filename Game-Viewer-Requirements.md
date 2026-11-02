@@ -114,6 +114,38 @@ https://github.com/user-attachments/assets/5086aaba-3d4c-4f99-8fc7-915b53d0c4c2
 
 The Viewer should not contain game-specific concepts such as players, ships, or resources. It should only display the renderables it receives. For example, a Battleship game could represent its board as a map and its ships and hit markers as objects. The Game Server team will define how game state is converted and sent to the Viewer.
 
+# Artifacts
+Both Viewers follow artifacts detailed under Server Requirements
+
+## Operation Contracts
+Listed Operations:
+creating a renderable --> create(renderable: GameRenderable): Promise<void>
+updating a renderable --> update(renderable: GameRenderable): Promise<void>
+
+
+**C1: Create a renderable (Task 2.3.2)**
+Operation: create(renderable: GameRenderable): Promise<void>
+Related issues: task 2.3.2, 2.3.1
+Preconditions: 
+- The viewer is initialized with a known tilesize resolution setup
+- No renderable with renderable.id exists
+Postconditions: 
+- A renderable gets created with the id in the viewer (with initialized properties)
+- The asset gets loaded. In case of a failure, a placeholder is rendered
+- PixiJS sprite gets created with all initialized properties
+
+**C2: Update a renderable (Task 2.3.3)**
+Operation: update(renderable: GameRenderable): Promise<void>
+Related issues: task 2.3.3, 2.3.1
+Preconditions: 
+- Viewer is initialized with a known tile size (resolution setup)
+- A PixiJS sprite exists for the given renderable id
+- renderable? differs from the currently stored renderable (we must impose a change, cannot update to the same existing thing when updating)
+Postconditions: 
+- The renderable asset gets loaded (if failure, placeholder gets used)
+- PixiJS sprite's properties get updated to reflect the change
+
+
 
 # PixiJS References
 
