@@ -118,30 +118,30 @@ The Viewer should not contain game-specific concepts such as players, ships, or 
 Both Viewers follow artifacts detailed under Server Requirements
 
 ## Operation Contracts
-Listed Operations:
-creating a renderable --> create(renderable: GameRenderable): Promise<void>
-updating a renderable --> update(renderable: GameRenderable): Promise<void>
+**Listed Operations:** <br>
+creating a renderable --> create(renderable: GameRenderable): Promise<void> <br>
+updating a renderable --> update(renderable: GameRenderable): Promise<void> <br>
 
 
 **C1: Create a renderable (Task 2.3.2)**
-Operation: create(renderable: GameRenderable): Promise<void>
-Related issues: task 2.3.2, 2.3.1
-Preconditions: 
+Operation: create(renderable: GameRenderable): Promise<void><br>
+Related issues: task 2.3.2, 2.3.1<br>
+Preconditions: <br>
 - The viewer is initialized with a known tilesize resolution setup
-- No renderable with renderable.id exists
-Postconditions: 
+- No renderable with renderable.id exists<br>
+Postconditions: <br>
 - A renderable gets created with the id in the viewer (with initialized properties)
 - The asset gets loaded. In case of a failure, a placeholder is rendered
 - PixiJS sprite gets created with all initialized properties
 
 **C2: Update a renderable (Task 2.3.3)**
-Operation: update(renderable: GameRenderable): Promise<void>
-Related issues: task 2.3.3, 2.3.1
-Preconditions: 
+Operation: update(renderable: GameRenderable): Promise<void><br>
+Related issues: task 2.3.3, 2.3.1<br>
+Preconditions: <br>
 - Viewer is initialized with a known tile size (resolution setup)
 - A PixiJS sprite exists for the given renderable id
-- renderable? differs from the currently stored renderable (we must impose a change, cannot update to the same existing thing when updating)
-Postconditions: 
+- renderable? differs from the currently stored renderable (we must impose a change, cannot update to the same existing thing when updating)<br>
+Postconditions: <br>
 - The renderable asset gets loaded (if failure, placeholder gets used)
 - PixiJS sprite's properties get updated to reflect the change
 
