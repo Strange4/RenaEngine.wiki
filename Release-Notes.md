@@ -257,12 +257,6 @@ Despite midterm exams and dependencies between team tasks, the team kept solid m
 - **Standard Canadian Startup Agency Rate:** $70 CAD / hour (blended agency rate for Canadian tech startups, discounted to stay competitive)
 - **Total Estimated Charge:** **$10,080 CAD**
 
-Contractor Estimate:
-
-Total Team Effort: TODO
-Standard Canadian Startup Agency Rate: $70 CAD / hour (blended agency rate for Canadian tech startups, discounted to provide competitive edge)
-Total Estimated Charge: TODO
-
 ## Retrospective
 
 ### What went well?
