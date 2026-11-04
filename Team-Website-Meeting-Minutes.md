@@ -8,15 +8,9 @@ Action items: <bullet points on what you will do, ideally linked to issues>
 
 ***
 ### Meeting #1: Team Division Presentation & Team Sync
-**Attendance**: nicolas-zampieri, SacciadisG, lucaieraci, kcrri
-<br> 
-
-**Absent**: NONE
-<br>
-
-**Note taker**: SacciadisG
-<br>
-
+**Attendance**: nicolas-zampieri, SacciadisG, lucaieraci, kcrri <br> 
+**Absent**: NONE <br>
+**Note taker**: SacciadisG <br>
 **Notes**:
 - TBC
 
