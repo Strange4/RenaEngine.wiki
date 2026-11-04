@@ -250,7 +250,7 @@ In Iteration 3, the team focused on building core cross-component features for o
 
 ## Velocity and Contractor Estimate
 
-Despite midterm exams and dependencies between team tasks, the team kept solid momentum across all sub-teams. Features were completed and merged with 100% test coverage and careful code reviews. To keep work flowing smoothly, a few dependent tasks were moved to Iteration 4. The team successfully finalized key architectural interfaces—such as websocket communication flows, renderable processor logic, and SDK download routes, giving us a clear path for end-to-end testing in the next sprint.
+Despite midterm exams and dependencies between team tasks, the team kept solid momentum across all sub-teams. Features were completed and merged with 100% test coverage and careful code reviews. To keep work flowing smoothly, a few dependent tasks were moved to Iteration 4 once it became clear time was short. The team successfully finalized some key architectural interfaces, such as websocket communication flows, renderable processor logic, and SDK download routes, giving us a clearer path to an MVP in the next sprint.
 
 **Contractor Estimate:**
 - **Total Team Effort:** ~144 hours (12 team members × ~12 hours average covering feature development, cross-team reviews, architecture updates, and demo prep)
