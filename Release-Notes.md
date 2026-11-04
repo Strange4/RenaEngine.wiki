@@ -246,11 +246,16 @@ First, team members will establish task assignments and map out dependencies dur
 
 ## Overall summary
 
-TEXT
+In Iteration 3, the team focused on building core cross-component features for our upcoming stakeholder demo. Key accomplishments include creating the participant token management UI for the website, implementing Server-Sent Events (SSE) for streaming renderables, setting up initial websocket connections for games, and delivering the participant SDK download features. Across the Game Server, Game Viewer, and Interaction Website teams, work progressed on real-time rendering pipelines, room management, container orchestration, and UI feature toggles. Despite schedule conflicts with university midterms, the team delivered solid end-to-end features and laid the foundation for live gameplay integration.
 
 ## Velocity and Contractor Estimate
 
-TEXT
+Despite midterm exams and dependencies between team tasks, the team kept solid momentum across all sub-teams. Features were completed and merged with 100% test coverage and careful code reviews. To keep work flowing smoothly, a few dependent tasks were moved to Iteration 4. The team successfully finalized key architectural interfaces—such as websocket communication flows, renderable processor logic, and SDK download routes, giving us a clear path for end-to-end testing in the next sprint.
+
+**Contractor Estimate:**
+- **Total Team Effort:** ~144 hours (12 team members × ~12 hours average covering feature development, cross-team reviews, architecture updates, and demo prep)
+- **Standard Canadian Startup Agency Rate:** $70 CAD / hour (blended agency rate for Canadian tech startups, discounted to stay competitive)
+- **Total Estimated Charge:** **$10,080 CAD**
 
 Contractor Estimate:
 
@@ -262,15 +267,15 @@ Total Estimated Charge: TODO
 
 ### What went well?
 
-TEXT
+Communication and pull request reviews were strong across all sub-teams this iteration. Code reviews were thorough, quick, and helpful: catching layout bugs, confirming security checks, and spotting missing connections early. Team members helped each other out, stepping in to extend features, clean up requirements, and work around midterm schedules. On top of that, cross-team planning on workflows helped us avoid duplicate work.
 
 ### What went wrong?
 
-TEXT
+Midterm exams caused scheduling delays and created bottlenecks when tasks depended on work from other people. Cross-team decisions on data storage were also disconnected early on, and still ongoing. Lastly, despite overall strong communication, there were some wiki updates and documentation changes that were made mid-sprint without notifying everyone, which caused minor confusion and extra refactoring.
 
 ### What improvements did/will you make?
 
-TEXT
+To run more smoothly in future iterations, the team will clearly mark "blocked by" and "blocking" relationships on GitHub issues during sprint planning. We will also leave key turning-point tasks unassigned so anyone who becomes free can pick them up. We will set clear inner-sprint deadlines for foundational tasks so delays don't block downstream work. Finally, data models and API contracts will be fully decided and posted on the wiki before coding starts, and we will establish a clear process to notify the team whenever decisions change.
 
 ## Breakdown by individual
 
@@ -311,8 +316,9 @@ TEXT
 - Thoroughly reviewed teammates' PRs (eg. PRs regarding Room Management & ZIP Upload Endpoint)
 
 #### @Marian-Hristov 
-- Refactored Docker Image and Container Services, abstracting & simplifying image & container services 
+- Refactored Docker Image and Container Services, abstracting & simplifying image & container services. Work to be continued in iteration 4.
 - Added build arguments for images and env. variables for containers, ensuring proper containerization
+- Implemented a bugfix for the dotnet CI (#121)
 
 #### @benjaminsunliu 
 - Thoroughly reviewed teammates' PRs relating to the Live Viewer.
