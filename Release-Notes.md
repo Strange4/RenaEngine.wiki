@@ -241,3 +241,108 @@ First, team members will establish task assignments and map out dependencies dur
 - Thoroughly reviewed all of the interaction-website team's PRs
 - Took meeting notes for interaction-website (smaller) team meeting
 - Wrote Iteration 2 release notes
+
+# Iteration 3
+
+## Overall summary
+
+TEXT
+
+## Velocity and Contractor Estimate
+
+TEXT
+
+Contractor Estimate:
+
+Total Team Effort: TODO
+Standard Canadian Startup Agency Rate: $70 CAD / hour (blended agency rate for Canadian tech startups, discounted to provide competitive edge)
+Total Estimated Charge: TODO
+
+## Retrospective
+
+### What went well?
+
+TEXT
+
+### What went wrong?
+
+TEXT
+
+### What improvements did/will you make?
+
+TEXT
+
+## Breakdown by individual
+
+#### @Strange4
+- Created endpoint for uploading zip files of user made code (Issue 3.2.6)
+- Added codeowners to github to manage code owned by teams (Issue 0.4.5)
+- Communicated with CGD stakeholder, planning meeting date
+
+#### @kcrri
+- Researched database options for the project and compared them on how well they fit the data and how easy they are to set up in Docker.
+- Co-authored, alongside nicolas-zampieri, the SDK download PR (#115), which adds a feature-flagged, participant-only download proxy and an SDK download panel on the participant page
+
+#### @JenLys
+- Created the LLL issue for the Team Viewer team
+- Delivered artifacts (operation contracts & wiki docs) for the creation and update logic for the Renderer 
+- Implemented a PR implementation fix (required based for all other interdependent issues)
+- Communicated with CGD stakeholder, planning meeting date, alongside Strange4
+
+#### @DallaliRim
+- Added removal of sprites in the Live Viewer (Task 2.3.4)
+- Connected the change processor to the Live Viewer with the remove handler
+- Added tests for removal in the renderer, the change processor and the Live Viewer
+- Thoroughly reviewed teammates' PRs (eg. PR 154)
+- Researched PixiJS in depth; logged how PixiJS handles removing objects from a scene (destroy(), containers, and how textures are cached and shared between sprites), and the RenderableChange removal behaviour in the Game Viewer Requirements.
+
+#### @YehJordan
+- Added a 'Rotation' variable to the GameRenderable interface to meet updated Game Viewer requirements 
+- Modified appropriate code using said interface to properly use the new variable.
+- Implemented a renderable processor allowing the Game Viewer to properly process the renderables.
+
+#### @Dopyo
+- Connected BattleshipGame to RenaEngine using IGame interface, implementing GetInitial and DoAction
+- Implemented CollectRenderables to convert ship placements, rotations, and hit/miss markers into 2D viewer coordinates
+- Implemented Renderable.cs models matching the game viewer specification (MAP, OBJECT, DECORATION)
+- Designed & implemented RenderableBroadcaster and added the `/render/stream/{playerId}` Server-Sent Events (SSE) endpoint
+- Wrote unit and integration tests for rendering pipelines and SSE streaming
+- Outlined US 3.6 for Renderable Streaming & Replay Management
+- Thoroughly reviewed teammates' PRs (eg. PRs regarding Room Management & ZIP Upload Endpoint)
+
+#### @Marian-Hristov 
+- Refactored Docker Image and Container Services, abstracting & simplifying image & container services 
+- Added build arguments for images and env. variables for containers, ensuring proper containerization
+
+#### @benjaminsunliu 
+- Thoroughly reviewed teammates' PRs relating to the Live Viewer.
+- Implemented renderable creation logic for the Live Viewer (#85)
+- Coordinated with teammates to redistribute tasks based on availability, ensuring continuous productivity
+
+#### @CanadianMaple-Syrup 
+- Expanded upon the initial sequence diagram for websocket communication and solidified its overall use, alongside Strange4
+- Ensured proper github issue workflows were followed for the server team.
+- Implemented the websocket connection endpoint to allow user to connect to the server
+- Implemented the initial game room manager that will allow games to be run from the server
+- Thoroughly reviewed teammates' PRs
+
+#### @lucaieraci 
+- Built the participant token management interface for admins (#118):
+- Added a website-side participant token store, alongside tests for the store, table, copy button and page
+- Added a route protection diagram to the Interaction Website Requirements wiki page (#52)
+- Participated in PR reviews for the website team (eg. reviewed PR 150)
+
+#### @nicolas-zampieri 
+- Built a participant-facing SDK download interface for TypeScript, C#, and Python.
+- Created a secure Next.js proxy route for downloading SDK archives from the game server.
+- Streamed ZIP archives without buffering them in website-server memory, alongside the addition of appropriate download and security response headers.
+- Designed a reusable language registry to simplify adding future SDK languages.
+- Added unit tests for the UI, proxy, authorization, feature gating, language validation, and error handling.
+- Participated in PR reviews for the website team
+
+#### @SacciadisG
+- Implemented SQLite foundation for the website, as a placeholder while database discussions are underway (#150)
+- Co-authored, alongside nicolas-zampieri, the SDK download PR (#115), adding a participant-only download proxy & SDK download panel component & logic.
+- Thoroughly reviewed all of the interaction-website team's PRs
+- Took meeting notes for interaction-website team meetings 
+- Wrote Iteration 3 release notes
