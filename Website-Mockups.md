@@ -10,4 +10,4 @@
 <img alt="Admin Dashboard pt2 v1" src="https://github.com/user-attachments/assets/fef9352b-c2e1-487f-98ce-53617ec75172" />
 
 ## Participant Dashboard
-<img alt="Participant Dashboard v1" src="https://github.com/user-attachments/assets/aa9e7de9-df05-4ca7-a18a-ebf7e7624e98" />
+<img alt="image" src="https://github.com/user-attachments/assets/ac4e881a-3bec-4e07-a7c5-c24ca56874a8" />
