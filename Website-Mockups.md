@@ -1,4 +1,4 @@
-# Website Mockups
+# Version 1
 ## Login Page
 <img alt="Login Page v1" src="https://github.com/user-attachments/assets/c4245b80-2b5f-4503-96a4-e183b77c5a2a" />
 
