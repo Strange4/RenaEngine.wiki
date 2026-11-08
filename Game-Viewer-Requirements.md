@@ -27,6 +27,10 @@ The game viewer must take a list of `RenderableChange`, which is a list of all t
 
 The game viewer must also be able to append to this list of Renderable changes a new change and be able to render the latest one whenever there is a new one.
 
+The viewer input sources are:
+1. Server side events
+2. Input .json file that holds and array or renderable change.
+
 # Animation and viewing a game
 
 Given this list of `RenderableChange`s, the game viewer must animate them in the order of the indexes.
