@@ -53,3 +53,24 @@ Then there is a Competition mode. After the user submits their code, nothing wil
 
 **Action items**: 
 - Each person will work on their assigned tasks for the upcoming iteration
+
+### Meeting #3: Iteration 4 planning (Nov. 8, 2026)
+**Attendance**: DallaliRim, YehJordan, benjaminsunliu, JenLys
+<br> 
+
+**Absent**: NONE
+<br>
+
+**Note taker**: JenLys
+<br>
+
+**Notes**:
+* Assigned story points for all 2.4 Tasks 
+* We also discussed a general look for the UI of the Playback Viewer to ensure that we are all on the same page
+<img width="897" height="503" alt="image" src="https://github.com/user-attachments/assets/8ed7c9df-c9df-4b7b-a242-bc230614cbad" />
+
+* Mauricio created an extra task for Pixel resolution--> (assigned to Jordan ) and he has worked on 2.5.1
+* 2.5.2 is also TO DO, but there is a possibility that this got tackled in 2.5.1, so Mauricio will let us know
+
+**Action items**: 
+- Each person will work on their assigned tasks for the upcoming iteration/release
