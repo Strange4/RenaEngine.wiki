@@ -65,6 +65,10 @@ public interface IDockerService
 }
 ```
 
+#### Docker networking
+To isolate the participant's containers, the docker service will need to create a docker network that includes *only* the participant container and the game-server when the game-server is running inside docker.
+
+When the game-server is not running within docker. The default networking bridge will suffice.
 
 # Running Simulations
 
