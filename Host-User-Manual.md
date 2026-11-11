@@ -33,3 +33,15 @@ public class ShotRecord
     public ShotResult Result { get; init; } = ShotResult.Miss;
 }
 ```
+
+### Handling Invalid turns
+TODO: flesh this out
+
+As a game developer, you need to take into account that the player may send invalid actions and respond accordingly. You have complete control over the game and therefore complete control over the game feel.
+
+#### Common Patterns
+- Ignoring invalid actions
+- Ending the game after a *serious* invalid action
+- Skipping the turn if a player does an invalid action
+- Making the player try again if they send an invalid action:
+	- Note that a player may *always* send an invalid action therefore the retry could *always* happen and make the game unplayable for the other players in turn based games.
