@@ -96,7 +96,7 @@ The origin of the rotation shall be the center of the `position` tile. For examp
 ![Rotation Example](./assets/ViewerRotationExample.png)
 
 ##### Map
-The map information will be given as the first renderable chagne, alone. To setup the rest of the changes. All of the later positions will be given
+The map information will be given in the first renderable change. To setup the rest of the changes. All of the later positions will be given
 ```json
 {
 	"index": 0,
