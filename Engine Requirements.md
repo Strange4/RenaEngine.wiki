@@ -1,0 +1,1 @@
+If we decide to use an ECS system and telling the engine only the stuff that would change. That would be more perfomant that doing the immediate UI mode that we are doing with collect renderables.
