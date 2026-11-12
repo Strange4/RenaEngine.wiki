@@ -2,6 +2,8 @@ User manual for collaborators of Rena Engine (collaborators of our Open Source m
 
 # How to run it
 - set up steps that any collaborator might need
+# Context on the VIEWER (liveviewer + replay/playback viewer) Module
+https://docs.google.com/document/d/1xGpO7zDw0lCEWF8X20zHjGEZWEc1giiuH_dLe2zoAWU/edit?usp=sharing
 
 # PixiJS
 
@@ -12,6 +14,7 @@ To create a JSON file (if there is none):
 npm init -y 
 npm install pixi.js
 ```
+To test out the Viewer component, make sure that you are under the website directory before you npm run dev
 
 The project will have the following structure:
 <img width="944" height="350" alt="image" src="https://github.com/user-attachments/assets/161d0e2e-5dbc-485d-b561-a5902ed8a192" />
