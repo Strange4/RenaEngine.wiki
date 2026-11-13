@@ -1,1 +1,12 @@
-Describe in bullet points or max one paragraph the most significant risk to the project. Conclude this discussion with how you have attacked this risk first (link to code or stories to provide concrete evidence) **Write the risks that will kill your project!**
+1. Rendering generic assets that are given from a headless game engine.
+
+Half the team will tackle that as the first task to make sure that it is possible.
+2. Translating the client SDK into the most popular languages that may or may not share all language features
+
+The other half of the team will tackle this first to make sure that it is possible.
+3. Organizers of these competitions find it cumbersome to make games in this engine
+
+We will be doing a day test every month with our stakeholders to make sure which areas could be improved about this game engine.
+4. Participants of these competitions might not find it easy to setup and compete in this competition.
+
+We will host informal “challenge evenings" focus groups with friends every two months to see which areas of participant user experience we could improve.
