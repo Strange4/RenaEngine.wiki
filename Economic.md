@@ -1,5 +1,3 @@
-Describe how you are going to make money or have some other kind of measurable impact.
-
 **RenaEngine is a free, MIT-licensed open-source project and is not designed to generate revenue.**
 Although some of it's value is economic since it helps game hosts save money, namely by removing the cost of building and hosting a programming strategy competition, Rena Engine has an emotional and societal value.
 
