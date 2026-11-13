@@ -14,3 +14,6 @@ Team Server:
 
 Team Viewer:
 Since PixiJS is widely used for our component and it is something new, we thoroughly verify the logic implemented to make sure that nothing breaks once the PR gets merged. Each member adds comments to explain their process and provides extra documentation + links to PixiJS notions and more such that the rest of the team can follow and get up to date with the notions used. Moreover, each implementation requires Jest tests with a coverage >81%. We also utilize SonarQube, which detects code replications and blocks merges if the code doesn't satisfy minimal criteria and %coverage.
+
+
+For each Release, with the help of our Stakeholder, we will host small-scale testing sessions with 5-10 testers. Testers will be mandated to document their findings and complete a Feedback Form to help us improve our product. Each release test will be different and test different functionalities and criteria. What needs to be tested will be laid out in the Form.
