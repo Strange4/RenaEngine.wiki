@@ -1,1 +1,4 @@
-What is your plan for making your system secure? 
+With RenaEngine, users will be able to get a code preview of their code. However! We consider all input as untrusted. 
+All communication between the SDKs, server, and dashboard is encrypted with TLS and game hosts need to authenticate to the dashboard in order to start their games (for their competitive events). Moreover, each participant would receive an API token that only lets them connect to their own agent. Each action is verified and validated against strict Protobuf schemas. Whenever a participant's code is ran, each bot runs in an isolated container with no network access to the organizer's infrastructure. Only accepted replay and action data will be rendered (data as a read only JSON sent to the viewer). It is also important to note that we plan on implementing a strict Content Security Policy to block XSS.
+
+Since our project is OpenSource, we make sure that no secrets are made public and that keys are shared in private chats.
