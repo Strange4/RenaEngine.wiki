@@ -1,1 +1,3 @@
-What is your plan for making your system performant?
+Fair point, that version described the design instead of the plan. Here's one that answers the "how":
+
+To make RenaEngine fast, we will first set clear performance goals, such as how quickly a turn must be processed and how many games one server must handle at once. We will then build the engine with these goals in mind: each game will run separately so many can be played side by side, messages will use a compact format that is quick to send, and only the changes from each turn will be sent instead of the whole map. For each major release (and stakeholder presentation), we will run tests that simulate a full event's worth of games at once, measure how each part performs, and fix the slowest parts first. These tests will also run automatically whenever we change the code, so we catch any slowdown before it reaches an event.
