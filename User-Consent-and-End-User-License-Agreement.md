@@ -85,6 +85,12 @@ This Agreement is governed by the laws of the Province of Quebec and the federal
 
 
 
+***
+
+***
+
+***
+
 
 # Consentement de l'utilisateur
 
@@ -170,3 +176,4 @@ Les renseignements personnels sont traités conformément au [Consentement de l'
 Le présent contrat est régi par les lois de la province de Québec et par les lois fédérales du Canada qui s'y appliquent. Tout différend sera soumis aux tribunaux du district judiciaire de Montréal. Les parties ont exigé que la présente convention soit rédigée en anglais après qu'une version française leur a été remise.
 
 *The parties have required that this Agreement be drawn up in English after a French version was made available.*
+***
