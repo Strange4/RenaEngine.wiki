@@ -1,6 +1,5 @@
 The game server is the brains of the game operation. It manages running the simulations for the players.
 
-
 # Requirements
 
 - Being able to run multiple games at once
@@ -197,3 +196,63 @@ flowchart TD
     PYFiles --> PYSDK["Python SDK"]
 ```
 
+
+# Game Events
+
+To communicate with the renderer and record what is happening inside a game. Events about a game will be recorded.
+
+All events will be recorded in json format using text enums to differentiate between them.
+Events will be gathered into a json array and sent once per game update.
+
+```json
+// SSE Events
+// event1
+[{eventType: "RENDERABLE_CHANGE"}, {eventType: "SOUND_PLAYED"}]
+// event2
+[{eventType: "RENDERABLE_CHANGE"}, {eventType: "SCORE_UPDATED"}]
+```
+#### RenderableChangeEvent
+
+The renderable determines that some renderable state has changed. It has been either created, updated, or deleted from the game.
+
+See [Game Viewer Requirements](Game-Viewer-Requirements#Defintions)
+
+```json
+{eventType: "RENDERABLE_CHANGE", ...}
+```
+#### GameStartedEvent
+Sent when the game has started.
+
+Format:
+```json
+{eventType: "GAME_STARTED"}
+```
+
+#### GameEndedEvent
+Sent when the game has ended. Also determines the winners.
+
+```json
+{eventType: "GAME_ENDED", winners: ["playerId1", "playerId2"]}
+```
+
+A game can end with an unforgivable action. When that happens, the game will send a game ended event with an error message saying why the game ended unexpectedly.
+
+```json
+{eventType: "GAME_ENDED", winners: ["playerId2"], error: ["playerId1 did an unforgivable action: They didn't place their battleships correctly in the first turn"]}
+```
+
+#### ScoreUpdatedEvent
+Sent the the score of players has been updated. Note that not all scores will be sent, only the ones of the players that have been updated will be sent.
+
+```json
+{eventType: "SCORE_UPDATED", scores: {"playerId1": 10, "playerId2": 0}}
+```
+
+#### SoundEvent
+> Note: This event will be implemented last due to its technical implementation cost compared to its value provided.
+
+Sent when a game sound needs to be be played.
+
+```json
+{eventType: "SOUND_PLAYED", assetPath: "/assets/hit.mp4"}
+```
