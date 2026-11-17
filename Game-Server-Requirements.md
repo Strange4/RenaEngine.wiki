@@ -210,9 +210,9 @@ Events will be gathered into a json array and sent once per game update.
 ```json
 // SSE Events
 // event1
-[{eventType: "RENDERABLE_CHANGE"}, {eventType: "SOUND_PLAYED"}]
+[{"eventType": "RENDERABLE_CHANGE"}, {"eventType": "SOUND_PLAYED"}]
 // event2
-[{eventType: "RENDERABLE_CHANGE"}, {eventType: "SCORE_UPDATED"}]
+[{"eventType": "RENDERABLE_CHANGE"}, {"eventType": "SCORE_UPDATED"}]
 ```
 #### RenderableChangeEvent
 
@@ -221,34 +221,34 @@ The renderable determines that some renderable state has changed. It has been ei
 See [Game Viewer Requirements](Game-Viewer-Requirements#Defintions)
 
 ```json
-{eventType: "RENDERABLE_CHANGE", ...}
+{"eventType": "RENDERABLE_CHANGE", ...}
 ```
 #### GameStartedEvent
 Sent when the game has started.
 
 Format:
 ```json
-{eventType: "GAME_STARTED"}
+{"eventType": "GAME_STARTED"}
 ```
 
 #### GameEndedEvent
 Sent when the game has ended. Also determines the winners.
 
 ```json
-{eventType: "GAME_ENDED", winners: ["playerId1", "playerId2"]}
+{"eventType": "GAME_ENDED", "winners": ["playerId1", "playerId2"]}
 ```
 
 A game can end with an unforgivable action. When that happens, the game will send a game ended event with an error message saying why the game ended unexpectedly.
 
 ```json
-{eventType: "GAME_ENDED", winners: ["playerId2"], error: ["playerId1 did an unforgivable action: They didn't place their battleships correctly in the first turn"]}
+{"eventType": "GAME_ENDED", "winners": ["playerId2"], "error": ["playerId1 did an unforgivable action: They didn't place their battleships correctly in the first turn"]}
 ```
 
 #### ScoreUpdatedEvent
 Sent the the score of players has been updated. Note that not all scores will be sent, only the ones of the players that have been updated will be sent.
 
 ```json
-{eventType: "SCORE_UPDATED", scores: {"playerId1": 10, "playerId2": 0}}
+{"eventType": "SCORE_UPDATED", "scores": {"playerId1": 10, "playerId2": 0}}
 ```
 
 #### SoundEvent
@@ -257,5 +257,5 @@ Sent the the score of players has been updated. Note that not all scores will be
 Sent when a game sound needs to be be played.
 
 ```json
-{eventType: "SOUND_PLAYED", assetPath: "/assets/hit.mp4"}
+{"eventType": "SOUND_PLAYED", "assetPath": "/assets/hit.mp4"}
 ```
