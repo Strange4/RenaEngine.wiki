@@ -69,9 +69,12 @@ To isolate the participant's containers, the docker service will need to create 
 
 When the game-server is not running within docker. The default networking bridge will suffice.
 
+## Communication protocols
+
+Communication between the participant docker containers and the game server docker container will need to be done via WebSockets and protobuf serialization of messages. The agents will always respond to messages forming a functional unary remote procedure call (RPC) for every state request that is sent.
 # Running Simulations
 
-The goal is to have the simulations run separatly from the graphics. This enables to us to simply store the server and client interactions as a sequence of linear events or actions from either side. This makes the game "run" headless as we can simply refer to these saved events in order to reconstruct the session and offload the rendering to the user.
+The goal is to have the simulations run separately from the graphics. This enables to us to simply store the server and client interactions as a sequence of linear events or actions from either side. This makes the game "run" headless as we can simply refer to these saved events in order to reconstruct the session and offload the rendering to the user.
 
 The container management would be done with Kubernetes Pods where we can start, stop and monitor how participant agents are doing (i.e. did they crash?). This architecture would help us to keep track of containers while writing less code.
 
