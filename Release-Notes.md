@@ -346,3 +346,121 @@ To run more smoothly in future iterations, the team will clearly mark "blocked b
 - Thoroughly reviewed all of the interaction-website team's PRs
 - Took meeting notes for interaction-website team meetings 
 - Wrote Iteration 3 release notes
+
+# Iteration 4 (Release 1)
+
+## Overall summary
+
+In Iteration 4, the team brought every component together for Release 1 and our first live playtest with the stakeholder (CGD). The Game Server can now run live games between participant bots in Docker through a matchmaker and game rooms, accept uploaded code, and stream renderables per player over SSE. The Game Viewer gained a dynamic, window-aware live viewer and a full replay viewer with play/pause, step and speed controls. The Interaction Website added participant code uploads, a SQLite foundation for users and tokens, participant token generation, a restyled dashboard and navigation to the live viewer. The playtest ran with real players and showed both the potential of the platform and the gaps we need to close: onboarding, player-facing error messages, logging and an easier Docker setup.
+
+## Velocity and Contractor Estimate
+
+The team delivered a working end-to-end demo for the playtest, which was the main goal of this release. Velocity was lower than the amount of work planned, and some teams missed their feature deadlines. Several tasks were completed or merged on the last days of the iteration, and a few were carried into Iteration 5: token revocation (#120) and login against the database (#144) are still to do. Release deliverables like the wiki, presentation and AI declarations were finished on the final day.
+
+**Contractor Estimate:**
+- **Total Team Effort:** ~240 hours (12 team members × ~20 hours average covering feature development, integration for the live demo, playtest organization, release documentation and the presentation)
+- **Standard Canadian Startup Agency Rate:** $70 CAD / hour (blended agency rate for Canadian tech startups, discounted to stay competitive)
+- **Total Estimated Charge:** **$16,800 CAD**
+
+## Retrospective
+
+### What went well?
+
+The project was stable enough to run a playtest with real people, and players wanted to keep playing and see how their solutions did. Team members were understanding of deadlines and pushed to get the demo ready, with several people working extra hours on the final integration. Cross-team communication was strong, and work was sequenced so that others could build on it early: the replay controller was merged early enough for play/pause and speed controls to be built on top of it. Reviews stayed thorough and quick across all sub-teams.
+
+### What went wrong?
+
+Release deliverables were left until the last day. The wiki, presentation, release notes and AI declarations were all finished at the end, which added a lot of stress, and not everyone was available on that last day to help. Some feature deadlines were missed because velocity wasn't high enough for the amount of work. Blocking dependencies were still an issue: for example, participant token generation waited on the SQLite foundation for most of the iteration. The playtest also showed that the platform isn't beginner-friendly without a guide, that players need clear error messages and a way to see a game before writing code, that unrecoverable errors end games too harshly, and that we don't have enough logging to debug in production. Running the full project locally still takes too many setup steps.
+
+### What improvements did/will you make?
+
+Building on last iteration's action items, teams used "blocked by" relationships and early merges to unblock dependent work. For Iteration 5, we will go through the release rubric at the start of the iteration and assign one person to track non-code deliverables such as the wiki, presentation and AI declarations. AI declarations will be added to each file and PR as it is written. The presentation will be started as a group at least one week before release, and we will hold a code freeze at least 24 hours before the end of an iteration. We will set feature deadlines and a velocity expectation for each team, and make Docker work for all teams so anyone can run and playtest the game in a few steps. Finally, we will use the playtest feedback to prioritize a player guide, better error messages and logging.
+
+## Breakdown by individual
+
+#### @Strange4
+- Coordinated with Concordia IITS to reserve the room for the playtest and tested the playtest environment
+- Created the endpoint for uploading participant code as a ZIP file (#148)
+- Implemented the live SSE event consumer for the Game Viewer (#178)
+- Added multiplayer live game viewer support on the server, broadcasting renderables per player (#193)
+- Co-implemented the GameRoom that runs live games, alongside CanadianMaple-Syrup
+- Thoroughly reviewed teammates' PRs
+
+#### @kcrri
+- Co-implemented participant code uploads and the associated proxy API route, alongside nicolas-zampieri (#207)
+- Implemented file size validation, token validation and a body size limit for uploads, with improved error handling
+- Styled the upload panel and integrated it with the CodeUploadPanel component
+- Added tests for upload error mapping and game server URL edge cases
+- Documented the ZIP structure constants and the file selection and upload functions
+
+#### @JenLys
+- Implemented renderable update logic (#161) and animations between updates (#166) for the Live Viewer
+- Implemented playback speed controls for the replay viewer (#187)
+- Created full documentation on how the Viewer module works, linked from the wiki ([Viewer module documentation](https://docs.google.com/document/d/1xGpO7zDw0lCEWF8X20zHjGEZWEc1giiuH_dLe2zoAWU/edit?usp=sharing))
+- Updated the Game Viewer Requirements wiki page to match the renderable operation contract artifacts
+- Added missing wiki pages: Diversity Statement, Budget, and [User Consent and End-User License Agreement](https://github.com/Strange4/RenaEngine/wiki/User-Consent-and-End-User-License-Agreement)
+- Wrote LLL documentation in the wiki
+- Spearheaded the slides for the Release 1 presentation
+- Served as the main contact with CGD and helped run the playtest with real players
+
+#### @DallaliRim
+- Implemented the replay controller (#183, task 2.4.1): a controller to manage playback of a recorded game and a recorded change source to replay a finished game's changes
+- Added the replay viewer page with a styled playback control bar
+- Added tests for the replay controller, recorded change source, replay viewer and playback controls
+- Added AI contribution declarations to her files and her section of AI_USAGE.md (#215)
+- Helped CanadianMaple-Syrup create diagrams for the wiki
+- Reviewed teammates' PRs (eg. PR #208)
+
+#### @YehJordan
+- Made the Game Viewer component dynamic based on the browser window and game map (#181)
+- Added play/pause controls for watching replays (#205)
+
+#### @Dopyo
+- Moved renderable diffing from Battleship into RenaEngine and added history tracking of game renderables (#185)
+- Improved the robustness of failing actions in Battleship (#191)
+- Helped create a `/test` endpoint demonstrating a running Battleship game (#178)
+- Created the map and hit/miss assets for Battleship to make the game renderables more visually appealing
+
+#### @Marian-Hristov
+- Connected container deletion to the Docker service so containers are cleaned up once they're no longer needed (#169)
+- Enhanced the Docker usage flow so `docker compose up --build` and `docker compose down` fully start and clean up the application, making it easier for hosts to run the game server (#195)
+
+#### @benjaminsunliu
+- Implemented renderable creation logic for the Live Viewer (#154)
+- Implemented backward and forward step controls for the replay viewer (#208)
+- Added AI declarations to the replay and change processor files
+- Thoroughly reviewed teammates' PRs relating to the Live Viewer
+
+#### @CanadianMaple-Syrup
+- Implemented the initial MatchMaker to spin up Docker bots for live testing, and co-implemented the GameRoom that runs live games, alongside Strange4 (#165)
+- Improved the house bot (#190) and fixed the mock scene blocking games (#201)
+- Created class and deployment diagrams with DallaliRim, added missing wiki sections, and helped make the presentation
+- Kept the team on track with GitHub workflows and AI usage declarations (#215)
+- Thoroughly reviewed teammates' PRs
+
+#### @lucaieraci
+- Implemented participant token generation (#119, PR #217):
+  - Added a user store on the SQLite `users` table that creates `PARTICIPANT-{id}-{secret}` tokens with 192-bit random secrets and stores only their SHA-256 hashes
+  - Added an admin-only `POST /api/admin/tokens` route
+  - Moved the participant token table from the JSON store onto SQLite
+  - Added a "Generate token" dialog that shows each token only once
+- Tested token generation end to end in Docker, including checking the database directly and confirming tokens persist across restarts
+- Reviewed, tested locally and approved the SQLite foundation PR (#150)
+- Wrote the LLL spike on server-generated token security (#206)
+- Updated AI contribution declarations for his earlier PRs (#89, #128)
+- Wrote the Iteration 4 release notes
+
+#### @nicolas-zampieri
+- Co-implemented participant code uploads across the Interaction Website and Game Server, alongside kcrri (#207)
+- Added the upload interface, a secure Next.js proxy, authentication and participant identification
+- Implemented file size, ZIP format and top-level `main.ts` validation with clear error messages
+- Added tests for uploads, validation, authentication and server integration
+- Addressed PR feedback on security, ZIP handling, code organization, formatting and Docker execution
+- Documented his learning on secure file transfers and Next.js service integration in an LLL spike
+
+#### @SacciadisG
+- Implemented the SQLite foundation and Docker volume for the website (#150)
+- Restyled the login and access-denied pages (#167), participant dashboard (#186) and admin dashboard (#188)
+- Added navigation elements to the live viewer from the website (#197)
+- Created and recorded the Release 1 presentation video, alongside JenLys
+- Added AI declarations to the website's app, server and shared files (#215)

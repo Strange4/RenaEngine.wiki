@@ -3,6 +3,9 @@ aka the Holy Grail to host their game using Rena Engine for their event/ competi
 
 A host must follow this guide step by step if they wish to succeed.
 
+# Running The Engine
+Make sure that you take a look at [[How To Run]] to make sure can run the game engine. Afterwards, you can create your own game or modify the game given in this example.
+
 # Game Development
 
 ### Creating Types

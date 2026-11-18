@@ -2,6 +2,8 @@
 
 **[[Home]]**
 
+**[[Getting Started]]**
+
 **[[User Manuals]]**
 *  > [[Collaborator User Manual]]
 *  > [[Participant User Manual]]
