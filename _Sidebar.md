@@ -7,7 +7,8 @@
 **[[User Manuals]]**
 *  > [[Collaborator User Manual]]
 *  > [[Participant User Manual]]
-*  > [[ Host User Manual]]
+*  > [[Host-User-Manual]]
+	* > [[How To Run]]
 
 **[[Game Ideas]]**
 
