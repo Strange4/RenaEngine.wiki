@@ -31,6 +31,7 @@ Make sure you have everything installed above.
 	1. run `npm install`
 	2. run `npm run dev`
 
+You now have the competition running on `http://localhost:3000`
 ### Modifying the running settings
 You can take a look at `.env.example` to see a list of settings that are modifiable to be able to run the game.
 
