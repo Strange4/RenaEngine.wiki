@@ -13,7 +13,7 @@ We want to make battleship as the first game.
 
 https://www.hasbro.com/common/instruct/battleship.pdf
 
-# Out Fish The Sea
+# Pirate The Sea
 
 - Teams of two but only one code submission. The teams are made to discuss and implement multiple strategies together.
 - There are two hubs that represent you and your opponents base on the map.
