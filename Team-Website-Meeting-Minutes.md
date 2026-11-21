@@ -20,7 +20,7 @@ Action items: <bullet points on what you will do, ideally linked to issues>
 - Create a designated sub-team channel in the project discord 
 - Create discussed user stories & split tasks for Iteration 1.
 
-### Meeting #2: TITLE
+### Meeting #2: Iteration 2 Check-in + E2E testing discussion
 **Attendance**: nicolas-zampieri, SacciadisG, lucaieraci, kcrri <br> 
 **Absent**: NONE <br>
 **Note taker**: SacciadisG <br>
