@@ -27,6 +27,7 @@ Action items: <bullet points on what you will do, ideally linked to issues>
 **Notes**:
 - Quick check-in: all parties okay with their assigned tasks. No real preference for one task or another
 - Should have issues for E2E testing of pages; these should be their own US's.
+- Discuss with Nick; he has expertise & familiarity from previous classes (eg. SOEN 390)
 
 **Action items**: 
 - N/A
