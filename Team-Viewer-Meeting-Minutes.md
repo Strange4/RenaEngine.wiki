@@ -74,3 +74,28 @@ Then there is a Competition mode. After the user submits their code, nothing wil
 
 **Action items**: 
 - Each person will work on their assigned tasks for the upcoming iteration/release
+
+### Meeting #4 Iteration 5 planning 
+
+**Date**: Nov. 23, 2026 from 3:00 PM to 4:00 PM
+
+**Attendance**: YehJordan, benjaminsunliu, JenLys
+
+**Absent**: DallaliRim
+
+**Note Taker**: YehJordan
+
+**Notes**:
+
+- Discussion on refactoring possibilities following implementation concerns during release 1
+- The game renderables should all be in a single container instead of 3 different containers separated by their Type.
+- Discussion on how the map should be rendered for the dynamic viewer. The map will be sent to the viewer alongside other renderables instead of individually. However the map will always be sent first
+- The mock scene is always being loaded, which is a nuisance during live game testing.  
+- Creation of user story 2.8 and its tasks, which are focused on refactoring and improving the Viewer component and codebase
+- Assigned the newly created tasks to the members of the Viewer team
+
+**Action items**:
+- Make the game renderable layering be based solely on the Z-index.
+- Remove the Viewer’s reliance on the mock scene. 
+- Improve user experience and usability of the Replay viewer component by adding an interactive tutorial.
+
