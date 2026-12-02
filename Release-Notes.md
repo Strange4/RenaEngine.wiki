@@ -469,26 +469,26 @@ Building on last iteration's action items, teams used "blocked by" relationships
 
 ## Overall summary
 
-TBD
+In Iteration 5, the team focused on several areas of planning ahead & refactoring, namely refactoring the Game Viewer, implementing replay saving and playback on the server, and rolling out UI updates across the Interaction Website. Despite heavy schedules from end-of-semester exams and final project deadlines, the team delivered key improvements—including real game data integration in the viewer, replay tutorial screens, websocket message chunking, and new admin and participant dashboard components. Some live viewer features were intentionally deferred to Iteration 6 while cross-team requirements are finalized, keeping the codebase clean and ready for upcoming releases.
 
 ## Velocity and Contractor Estimate
 
-TBD
+Due to busy end-of-semester schedules and final exams, team availability was lower than in previous sprints, resulting in fewer hours logged overall. However, by prioritizing core refactoring, replay mechanics, and essential UI controls, the team maintained steady progress and merged well-tested updates across all sub-teams. Several complex live-viewing tasks were pushed to the next iteration to allow for proper cross-team alignment once exam schedules clear up.
 
 **Contractor Estimate:**
-- **Total Team Effort:** ~240 hours (12 team members × ~20 hours average covering feature development, integration for the live demo, playtest organization, release documentation and the presentation)
-- **Standard Canadian Startup Agency Rate:** $70 CAD / hour (blended agency rate for Canadian tech startups, discounted to stay competitive)
-- **Total Estimated Charge:** **$16,800 CAD**
+- **Total Team Effort:** ~108 hours (12 team members × ~9 hours average covering codebase refactoring, replay features, UI updates, PR reviews, and release planning)
+- **Standard Canadian Startup Agency Rate:** $70 CAD / hour (blended agency rate for Canadian tech startups, discounted to provide competitive edge)
+- **Total Estimated Charge:** **$7,560 CAD**
 
 ## Retrospective
 
 ### What went well?
 
-Planning and task distribution worked smoothly across the sub-teams this iteration. Leaving blocking tasks unassigned allowed team members to pick up work flexibly as their schedules opened up, and everyone knew what to focus on early in the sprint. Code reviews continued to be thorough and effective, catching subtle issues like slice offset bugs in message chunking, refining timeout behaviors, and ensuring CSS units scaled properly. Even with heavy end-of-semester exam schedules, the team stayed communicative, adapted priorities when features were unclear, and stepped into organizational roles to keep project milestones on track.
+Planning and task distribution worked smoothly across the sub-teams this iteration. Leaving blocking tasks unassigned allowed team members to pick up work flexibly as their schedules opened up. Code reviews continued to be thorough and effective, catching subtle issues like slice offset bugs in message chunking, refining timeout behaviors, and ensuring CSS units scaled properly. Even with heavy end-of-semester exam schedules, the team stayed communicative, adapted priorities when features were unclear, and stepped into organizational roles to keep project milestones on track.
 
 ### What went wrong?
 
-End-of-semester exams and final project deadlines severely limited team availability, slowing overall output and delaying documentation updates. Ambiguity around cross-team requirements—specifically how live game connections, player disconnects, and replay delivery should work between the Server and Viewer—led us to defer parts of the live viewer features. Furthermore, a lack of upfront coordination on UI changes caused a visual clash when parallel styling updates (the retro theme refactor and the replay tutorial screen) merged onto shared viewer pages without a joint visual review. Finally, skipping full Jest test runs on CSS-only pull requests and renaming active branches caused minor regressions and split PR review histories.
+End-of-semester exams and final project deadlines severely limited team availability, slowing overall output and delaying documentation updates. Despite good overall communication, some ambiguity around cross-team requirements—specifically how live game connections, player disconnects, and replay delivery should work between the Server and Viewer—led us to defer parts of the live viewer features. Furthermore, skipping full Jest test runs on CSS-only pull requests and renaming active branches caused minor regressions and split PR review histories.
 
 ### What improvements did/will you make?
 
@@ -520,13 +520,18 @@ To prevent visual regressions and broken workflows, the team will run the full J
 - Went over Strange4's server/viewer tests and added missing ones (SSE route, renderable handlers, SSE change source, scene source, Live Viewer and Replay Viewer)
 
 #### @YehJordan
-- TEXT
+- Refactored map initialization method in the viewer component’s renderer.
+- Thoroughly reviewed JenLys and benjaminsunliu’s PRs
 
 #### @Dopyo
-- TEXT
+- Implemented replay saving for saving replay file to disk
+- Implemented replay playback endpoint for retrieving replay file
+- Thoroughly reviewed PRs
 
 #### @Marian-Hristov
-- TEXT
+- Worked on & integrated #241 Stop a game when there's no players in it
+- Implemented stopping a game when all the players have left the room
+- Added the TimeProvider for time sensitive tests; adds timeout for players to make then disconnect from websocket
 
 #### @benjaminsunliu
 - Planned, created and assigned task issues for US 2.5 Watch a Live Game
@@ -536,14 +541,21 @@ To prevent visual regressions and broken workflows, the team will run the full J
 - Reviewed PR’s of the Game Viewer
 
 #### @CanadianMaple-Syrup
-- TEXT
+- Made the websocket communication more compatible by having it split up messages into smaller chunks before sending them.
+- Provided in-depth reviews for PRs, namely the stopping of empty games & the implementing of replay saving PRs.
+- Planned alongside the server team on how to catch up on work and get ahead during the winter break, ensuring a smooth Release 2.
 
 #### @lucaieraci
-- TEXT
+- Improved layout of admin dashboard, particularly by capping size of participant token table
+- Implemented "upload test agents" UI component to admin dashboard
 
 #### @nicolas-zampieri
-- TEXT
+- Refactored feature toggling for admins
+- Implemented on/off admin feature toggling for controlling participant code submission 
 
 #### @SacciadisG
-- TEXT
+- Thoroughly reviewed PRs
+- Participated in mid-capstone team meeting to ensure proper planning going forward
+- Planned iterations 5 & 6 moving forward for the website team
+- Implemented reusable 'past games list' UI component to showcase past games for replay & integrated it onto participant dashboard
 
