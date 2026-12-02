@@ -100,6 +100,11 @@ We must be able to accept any number of players that are playing the same "game"
 
 Since one of the requirements is to be able to handle a great amount of player, we want to reduce minimize the amount of simulation to run once it is time to score players. Therefore, with huge amounts of players, we will run and ELO rating system similar to how chess rating works. The point is to have everyone go through a maximum amount of games against other players in order to get a ELO rating.
 
+#### Available matchmaking styles
+- TrueSkill (ELO)
+- Brackets
+- RoundRobbin
+
 ### Finals
 
 Once an ELO rating is achieved, the players are ranked according to their rating from best to worst. Then, a group of 2^X top players are chose to compete in tournament elimination style games with an odd amount of rounds in order to produce a winner from each matchup. Thus, players progress through the brackets, and a winner is is declared in log(X) matches. The hosts will also be able to make the entire tournament or only certain brackets viewable by all the players at once. Following the design of [Simlations](#simulations), we will have the rounds simulated and then replayed live so that other players can view them.
