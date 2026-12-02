@@ -464,3 +464,86 @@ Building on last iteration's action items, teams used "blocked by" relationships
 - Added navigation elements to the live viewer from the website (#197)
 - Created and recorded the Release 1 presentation video, alongside JenLys
 - Added AI declarations to the website's app, server and shared files (#215)
+
+# Iteration 5
+
+## Overall summary
+
+TBD
+
+## Velocity and Contractor Estimate
+
+TBD
+
+**Contractor Estimate:**
+- **Total Team Effort:** ~240 hours (12 team members × ~20 hours average covering feature development, integration for the live demo, playtest organization, release documentation and the presentation)
+- **Standard Canadian Startup Agency Rate:** $70 CAD / hour (blended agency rate for Canadian tech startups, discounted to stay competitive)
+- **Total Estimated Charge:** **$16,800 CAD**
+
+## Retrospective
+
+### What went well?
+
+Planning and task distribution worked smoothly across the sub-teams this iteration. Leaving blocking tasks unassigned allowed team members to pick up work flexibly as their schedules opened up, and everyone knew what to focus on early in the sprint. Code reviews continued to be thorough and effective, catching subtle issues like slice offset bugs in message chunking, refining timeout behaviors, and ensuring CSS units scaled properly. Even with heavy end-of-semester exam schedules, the team stayed communicative, adapted priorities when features were unclear, and stepped into organizational roles to keep project milestones on track.
+
+### What went wrong?
+
+End-of-semester exams and final project deadlines severely limited team availability, slowing overall output and delaying documentation updates. Ambiguity around cross-team requirements—specifically how live game connections, player disconnects, and replay delivery should work between the Server and Viewer—led us to defer parts of the live viewer features. Furthermore, a lack of upfront coordination on UI changes caused a visual clash when parallel styling updates (the retro theme refactor and the replay tutorial screen) merged onto shared viewer pages without a joint visual review. Finally, skipping full Jest test runs on CSS-only pull requests and renaming active branches caused minor regressions and split PR review histories.
+
+### What improvements did/will you make?
+
+To prevent visual regressions and broken workflows, the team will run the full Jest test suite alongside builds for every website PR—including CSS-only changes—and perform visual checks on shared pages before merging overlapping style updates. We will also avoid renaming branches with open PRs. To clear up cross-team ambiguity, we will finalize technical decisions—such as player disconnect handling and server-to-viewer replay streaming—and document them in issues or meeting minutes before writing code. Finally, we will hold regular team syncs, improve local setup documentation, and align UI palette updates across sub-teams early on.
+
+## Breakdown by individual
+
+#### @Strange4
+- Thoroughly reviewed PRs 
+- Prepared meetings with CGD to focus next sprints and expectations
+- Started creating and formalizing different types of tournament styles
+
+#### @kcrri
+- Refactored styles across the app for a more cohesive design, including global styles, admin, login, participant, access-denied, the top bar, and switch components
+- Refactored button styles across components for consistency
+- Restyled the file selector button in the code upload panel
+- Made the loading spinner dimensions and border responsive
+- Fixed the contrast of the disabled replay play icon
+- Enhanced live viewer styles and background
+- Reviewed team-website PRs
+
+#### @JenLys
+- Worked on refactoring the Replay viewer
+- Implemented a Guided Tutorial screen for the user #232
+
+#### @DallaliRim
+- Removed the mock scene from the Live Viewer and Replay Viewer so they use real game data instead. Mock scene is still kept for e2e testing
+- Refactored the viewer so it skips bad SSE messages instead of crashing
+- Went over Strange4's server/viewer tests and added missing ones (SSE route, renderable handlers, SSE change source, scene source, Live Viewer and Replay Viewer)
+
+#### @YehJordan
+- TEXT
+
+#### @Dopyo
+- TEXT
+
+#### @Marian-Hristov
+- TEXT
+
+#### @benjaminsunliu
+- Planned, created and assigned task issues for US 2.5 Watch a Live Game
+- Planned, created and assigned task issues for US 2.8 Refactor Game Viewer
+- Implemented Handle Start and End Recording States #175
+- Implemented Refactor Renderable Layer Management#229
+- Reviewed PR’s of the Game Viewer
+
+#### @CanadianMaple-Syrup
+- TEXT
+
+#### @lucaieraci
+- TEXT
+
+#### @nicolas-zampieri
+- TEXT
+
+#### @SacciadisG
+- TEXT
+
