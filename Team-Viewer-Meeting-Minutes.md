@@ -99,3 +99,23 @@ Then there is a Competition mode. After the user submits their code, nothing wil
 - Remove the Viewer’s reliance on the mock scene. 
 - Improve user experience and usability of the Replay viewer component by adding an interactive tutorial.
 
+### Meeting #5 Iteration 6 planning 
+
+**Date**: Dec. 7th, 2026 from 5:00 PM to 6:00 PM
+
+**Attendance**: YehJordan, benjaminsunliu, JenLys, DallaliRim
+
+**Absent**: NONE
+
+**Note Taker**: YehJordan
+
+**Notes**:
+
+- Discussions on the tasks to undertake, mainly related to the replay viewer and some server connections.
+- Creation of a new User Story. #261 Load a saved game recording from the game server.
+- Discussed this iteration's availabilities and future availabilities for next iteration.
+- Separation of tasks and order of completion.
+
+
+
+
