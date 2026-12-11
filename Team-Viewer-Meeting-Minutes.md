@@ -8,7 +8,7 @@ Action items: <bullet points on what you will do, ideally linked to issues>
 
 ***
 ### Meeting #1: Team Division Presentation & Team Sync (Sept. 18, 2026)
-**Attendance**: DallaliRim, YehJordan, benjaminsunliu, Nolan, JenLys
+**Attendance**: DallaliRim, YehJordan, benjaminsunliu, CanadianMaple-Syrup, JenLys
 <br> 
 
 **Absent**: NONE
@@ -34,7 +34,7 @@ Then there is a Competition mode. After the user submits their code, nothing wil
 
 ***
 ### Meeting #2: Iteration 2+3 planning (Oct. 13, 2026)
-**Attendance**: DallaliRim, YehJordan, benjaminsunliu, Nolan, JenLys
+**Attendance**: DallaliRim, YehJordan, benjaminsunliu, CanadianMaple-Syrup, JenLys
 <br> 
 
 **Absent**: NONE
