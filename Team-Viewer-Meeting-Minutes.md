@@ -75,9 +75,7 @@ Then there is a Competition mode. After the user submits their code, nothing wil
 **Action items**: 
 - Each person will work on their assigned tasks for the upcoming iteration/release
 
-### Meeting #4 Iteration 5 planning 
-
-**Date**: Nov. 23, 2026 from 3:00 PM to 4:00 PM
+### Meeting #4 Iteration 5 planning (Nov. 23, 2026)
 
 **Attendance**: YehJordan, benjaminsunliu, JenLys
 
@@ -99,9 +97,7 @@ Then there is a Competition mode. After the user submits their code, nothing wil
 - Remove the Viewer’s reliance on the mock scene. 
 - Improve user experience and usability of the Replay viewer component by adding an interactive tutorial.
 
-### Meeting #5 Iteration 6 planning 
-
-**Date**: Dec. 7th, 2026 from 5:00 PM to 6:00 PM
+### Meeting #5 Iteration 6 planning (Dec. 7th, 2026)
 
 **Attendance**: YehJordan, benjaminsunliu, JenLys, DallaliRim
 
