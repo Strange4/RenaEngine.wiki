@@ -1,19 +1,46 @@
-Discuss how you will test your system. Discuss continuous integration strategy.
+# Testing Strategy
 
-Discuss how code/pull-requests will be reviewed and approved
+The game server uses NUnit unit and integration tests. The website uses Jest for unit tests and has Playwright end-to-end tests. Run the tests relevant to your changes before opening a pull request.
 
-You will use GitHub Actions.
+From the repository root, run the server tests with .NET 10:
 
+```bash
+cd game-server
+dotnet restore
+dotnet build --configuration Release
+dotnet test --configuration Release --filter "TestCategory!=SDKGeneration"
+```
 
-Our Team is using GitHub Actions.
-Each sub-team of Rena Engine, be it the Website team, Server Team or Viewer Team, creates PRs for each component worked on. Before approving, each PR is meticulously studied. Below are the ways each team verifies their PRs and conducts tests + CI/CD:
+The CI test workflow excludes the `SDKGeneration` category. To check C# formatting, run:
 
-Team Website:
+```bash
+cd game-server
+dotnet tool restore
+dotnet csharpier check .
+```
 
-Team Server:
+Run website tests and build with Node.js 24:
 
-Team Viewer:
-Since PixiJS is widely used for our component and it is something new, we thoroughly verify the logic implemented to make sure that nothing breaks once the PR gets merged. Each member adds comments to explain their process and provides extra documentation + links to PixiJS notions and more such that the rest of the team can follow and get up to date with the notions used. Moreover, each implementation requires Jest tests with a coverage >81%. We also utilize SonarQube, which detects code replications and blocks merges if the code doesn't satisfy minimal criteria and %coverage.
+```bash
+cd website
+npm ci --ignore-scripts
+npm rebuild better-sqlite3
+npm test -- --ci --coverage
+npm run build
+```
 
+Playwright tests are available with `npm run test:e2e`; they are not currently run by the website CI workflow.
 
-For each Release, with the help of our Stakeholder, we will host small-scale testing sessions with 5-10 testers. Testers will be mandated to document their findings and complete a Feedback Form to help us improve our product. Each release test will be different and test different functionalities and criteria. What needs to be tested will be laid out in the Form.
+# Continuous Integration
+
+GitHub Actions runs checks on pull requests and pushes to `main`. Website and server workflows are path-filtered to their respective directories and workflow files. The server workflow restores and builds the solution, runs tests (excluding `SDKGeneration`), and uploads coverage to Codecov. The website workflow installs dependencies, runs Jest with coverage, builds the site, and uploads coverage to Codecov. Separate workflows run CSharpier formatting checks and SonarQube analysis.
+
+The pull-request template requests at least 80% test coverage, passing tests, and manual testing where applicable. Codecov receives coverage reports; the workflow files do not themselves show an enforced coverage threshold.
+
+# Pull Requests and Reviews
+
+Pull requests should include or update relevant tests and pass CI. Reviewers check test coverage and code quality before approving.
+
+# Release and Usability Testing
+
+For each release, work with the stakeholder to run a small playtest with 5–10 testers. Define the features and tasks to evaluate, collect feedback using a form, and record observed issues and follow-up work. Each release should test relevant new functionality and criteria. The current CI workflows do not define dedicated performance or security test suites.
