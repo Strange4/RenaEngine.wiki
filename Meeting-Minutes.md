@@ -14,6 +14,7 @@ Action items: <bullet points on what you will do, ideally linked to issues>
 
 # General Meeting Minutes
 * 2026-10-03: [Meeting #1: Team Division Presentation & Team Sync](https://github.com/Strange4/RenaEngine/wiki/Meeting-Minutes#meeting-1-team-division)
+* 2026-11-07: [Meeting #3: Stakeholder Feedback and Documentation](https://github.com/Strange4/RenaEngine/wiki/Meeting-Minutes#meeting-3-stakeholder-feedback-and-documentation)
 
 ***
 ### Meeting #1: Team Division Presentation & Team Sync
@@ -84,3 +85,26 @@ Action items: <bullet points on what you will do, ideally linked to issues>
 - Create Stakeholder Review Column in Projects
 - Research the listed games above (Frostpunk, World of Warcraft 3, and Age of Empires)
 - Work on Battleship game to have it ready (no UI/ music-- just logic + seeing the thing work) by NOVEMBER 16
+
+***
+### Meeting #3: Stakeholder Feedback and Documentation
+**Date**: November 7, 2026 at 2:00 PM
+<br>
+
+**Attendance**: Strange4, Marian-Hristov, CGD
+<br>
+
+**Absent**: NONE
+<br>
+
+**Note taker**: Strange4
+<br>
+
+**Notes**:
+- CGD's main feedback was that the project needs substantially more polish.
+- Documentation must be improved enough for Adam to run the project and test features independently.
+- The team should prioritize making setup and testing instructions clear and accessible.
+
+**Action items**:
+- Increase the project's overall polish before stakeholder testing.
+- Improve the developer and user documentation so Adam can run all components and test the system on his own.
