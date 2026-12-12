@@ -15,6 +15,8 @@ Recording Viewer:
 Live Viewer:
 - Save the list of changes as they are received to be able to play them back upon termination (extra)
 
+# To view the games (urls for testing)
+For the live viewer: /live-viewer/5   or any other # 
 # Setup
 
 Before being to render anything, the game viewer must must receive the first renderable (index 0) as the map to render the other renderables to the scale of the map. The viewer may also load and save all items in `/assets/renderables` since they are potential renderable assets.
