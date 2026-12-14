@@ -18,12 +18,12 @@ In your `.env` file, you *must* set the variable `DOCKER_GID` to the docker grou
 
 **On windows (wsl)**
 1. Open a terminal and type `wsl` to enter into a wsl shell.
-2. Type  `stat -Lc '%g' /run/docker.sock`
+2. Type  `stat -Lc '%g' /var/run/docker.sock`
 3. The number is your `DOCKER_GID`. Replace that number in your `.env` file.
 
 **On linux**
 1. Open a terminal
-2. Type  `stat -Lc '%g' /run/docker.sock`
+2. Type  `stat -Lc '%g' /var/run/docker.sock`
 3. The number is your `DOCKER_GID`. Replace that number in your `.env` file.
 
 ### Picking which game to play
