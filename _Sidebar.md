@@ -3,10 +3,7 @@
 **[[Home]]**
 
 **[[Getting Started]]**
-
-**[[User Manuals]]**
-*  > [[Collaborator User Manual]]
-*  > [[Participant User Manual]]
+*  > [[Game-Dev-User-Manual]]
 *  > [[Host-User-Manual]]
 * > [[Installation-Requirements]]
 
