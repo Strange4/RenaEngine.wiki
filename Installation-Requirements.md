@@ -4,7 +4,9 @@
 ### This repository
 Please clone [this repo](https://github.com/Strange4/RenaEngine/)!
 ### Docker
-Please take a look at [How to install docker](https://docs.docker.com/engine/)
+Please take a look at [How to install docker](https://docs.docker.com/engine/).
+
+If you are on windows make sure you use WSL2 and set the [WSL Integration with default distro](https://docs.docker.com/desktop/features/wsl/#enable-docker-in-a-wsl-2-distribution). The default distro must be a different one from `docker-desktop`.
 
 ## For Making a Game
 ### CSharp 10.0
