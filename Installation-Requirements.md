@@ -16,7 +16,7 @@ Please take a look at [How to install the protobuf compiler](https://protobuf.de
 ### Language Specific
 
 - Typescript
-	- Install [[#node + npm]]
+	- Install [Node and NPM](#node_+_npm)
 	- Navigate to `/game-server/Rena/generated/typescript/sdk-tools`
 	- On your terminal on that directory, run `npm install`
 
