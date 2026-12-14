@@ -1,3 +1,5 @@
+TODO: find a way on how to add markdown docs on the server instead of here
+
 The following is a User Manual for a Participant.
 
 # Setup
