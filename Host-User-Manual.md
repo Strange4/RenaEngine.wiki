@@ -39,7 +39,7 @@ In the `.env` file, you can modify the variable `GAME_PATH` to the relative path
 At the root of the repository, run `docker compose up --build`. This should build everything
 Navigate on your browser to `http://localhost:3000` and you should see the competition running!
 ### Running Locally
-Most competitions should  be run with [Docker]([[#Using Docker]]). But you may want to run the competition locally to have a bit more control and see how this engine works.
+Most competitions should  be run with [Docker](#using-docker). But you may want to run the competition locally to have a bit more control and see how this engine works.
 
 Please ensure that you have all the installation requirements for making a game ([[Installation-Requirements#For Making a Game]]).
 
