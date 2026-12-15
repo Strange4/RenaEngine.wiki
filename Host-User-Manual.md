@@ -1,6 +1,6 @@
 Use this as your guide on how to run and manage your own competition.
 
-Make sure that you take a look at [[Installation-Requirements]] to make sure you can run the game engine. Afterwards, you can [create your own game]([[Game-Dev-User-Manual]]) or modify the game given in this example.
+Make sure you take a look at [[Installation-Requirements]] to verify that you can run the game engine. Afterwards, you can [create your own game]([[Game-Dev-User-Manual]]) or modify the game given in this example.
 
 # Running an example game
 [This repo](https://github.com/Strange4/RenaEngine/) comes with an example [Battleship Game](https://en.wikipedia.org/wiki/Battleship_(game)) to give a feel on how to run a game (and how to develop it).
@@ -8,27 +8,27 @@ Make sure that you take a look at [[Installation-Requirements]] to make sure you
 In this guide you will run the Battleship game but the guide should work for any game.
 
 ### Settings
-Create a file called `.env` at  the root of the repository, this file will be your main settings file for running the competition.
+Create a file called `.env` at the root of the repository. This file will be your main settings file for running the competition.
 
-Take a look at the `.env.example` file in the root of the repository, you will see a few example settings that you can configure. The value in the examples are the default value that you can override anytime in the `.env` file.
+[Take a look at the `.env.example` file](https://github.com/Strange4/RenaEngine/blob/main/.env.example) in the root of the repository. It contains example settings that you can configure. The values shown are defaults that you can override in the `.env` file.
 
 > Hint: You can copy and paste the `.env.example` into `.env` for a quick start.
 ### Docker setup
-In your `.env` file, you *must* set the variable `DOCKER_GID` to the docker group id on your machine.
+In your `.env` file, you *must* set the variable `DOCKER_GID` to the Docker group ID on your machine.
 
-**On windows (wsl)**
+**On Windows (WSL)**
 1. The `DOCKER_GID` is 0
 
-**On linux**
+**On Linux**
 1. Open a terminal
 2. Type  `stat -Lc '%g' /var/run/docker.sock`
 3. The number is your `DOCKER_GID`. Replace that number in your `.env` file.
 
 ### Picking which game to play
 
-Take a look at the `.env.example` file in the root of the repository, you will see a few example settings that you can configure. The value in the examples are the default value that you can override anytime in the `.env` file.
+[Take a look at the `.env.example` file](https://github.com/Strange4/RenaEngine/blob/main/.env.example) in the root of the repository. It contains example settings that you can configure. The values shown are defaults that you can override in the `.env` file.
 
-> Please note that modifying the files in the `.env.example` **does nothing** since you have to create a `.env` file to make the settings take place.
+> Please note that modifying `.env.example` **does nothing** because you must create a `.env` file to apply the settings.
 
 In the `.env` file, you can modify the variable `GAME_PATH` to the relative path of your game. By default this is the battleship game but you may want to run another one.
 
@@ -41,25 +41,24 @@ Most competitions should  be run with [Docker](#using-docker). But you may want 
 
 Please ensure that you have all the installation requirements for making a game ([[Installation-Requirements#For Making a Game]]).
 
-1. Set the `TSProtoPath` variable in your `.env` depending on your OS (take a look at `.env.example`)
-2. Open a terminal
-3. Run
-4. Navigate to `/game-server/BattleshipServer` (or whichever game you want to play) and 
+1. Set the `RenaOptions__TSProtoPath` variable in your `.env` depending on your OS (take a look at [`.env.example`](https://github.com/Strange4/RenaEngine/blob/main/.env.example)).
+2. Open a terminal and navigate to `/game-server/Rena/generated/typescript/sdk-tools`, then run `npm install`.
+3. Navigate to `/game-server/BattleshipServer` (or whichever game you want to play) and
 	1. run `dotnet run --generate` to generate the participants SDK (skip if you don't need them)
 	2. run `dotnet run` to run the game server.
-5. In a new terminal, navigate to `/website` and
+4. In a new terminal, navigate to `/website` and
 	1. run `npm install`
 	2. run `npm run dev`
 
 You now have the competition running on `http://localhost:3000`
 
 # Playing your own game
-If you'd like to play your own game, you can play test againts the house bot by writing your own bot.
+If you'd like to play your own game, you can play-test against the house bot by writing your own bot.
 1. Navigate to `http://localhost:3000` and login as admin (or any other created user)
 2. Download the SDK of your choice.
 3. Start programming.
-4. Look at the readme to know how to run your bot
-5. Navigate to the live viewer to see how you fair against the house bot!
+4. Look at the `README.md` included with the downloaded SDK to learn how to run your bot
+5. Navigate to the live viewer to see how you fare against the house bot!
 
 # Allowing participants to participate
 
