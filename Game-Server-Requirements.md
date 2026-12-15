@@ -249,11 +249,11 @@ A game can end with an unforgivable action. When that happens, the game will sen
 {"eventType": "GAME_ENDED", "winners": ["playerId2"], "error": ["playerId1 did an unforgivable action: They didn't place their battleships correctly in the first turn"]}
 ```
 
-#### ScoreUpdatedEvent
-Sent the the score of players has been updated. Note that not all scores will be sent, only the ones of the players that have been updated will be sent.
+#### PlayerStateUpdatedEvent
+A specific statistic about a player has been updated. See which one
 
 ```json
-{"eventType": "SCORE_UPDATED", "scores": {"playerId1": 10, "playerId2": 0}}
+{"eventType": "STAT_UPDATED", "playerId1": {"score": 10, "color": "blue"}}
 ```
 
 #### SoundEvent
@@ -262,5 +262,5 @@ Sent the the score of players has been updated. Note that not all scores will be
 Sent when a game sound needs to be be played.
 
 ```json
-{"eventType": "SOUND_PLAYED", "assetPath": "/assets/hit.mp4"}
+{"eventType": "SOUND_PLAYED", "soundId": 1, "assetPath": "/assets/hit.mp4", "loop": true, "stop": true}
 ```
