@@ -559,3 +559,100 @@ To prevent visual regressions and broken workflows, the team will run the full J
 - Planned iterations 5 & 6 moving forward for the website team
 - Implemented reusable 'past games list' UI component to showcase past games for replay & integrated it onto participant dashboard
 
+# Iteration 6
+
+## Overall summary
+
+In Iteration 6, the team focused ....
+
+## Velocity and Contractor Estimate
+
+Due to busy end-of-semester schedules and final exams, team availability was lower than in previous sprints, resulting in fewer hours logged overall. However, by prioritizing core refactoring, replay mechanics, and essential UI controls, the team maintained steady progress and merged well-tested updates across all sub-teams. Several complex live-viewing tasks were pushed to the next iteration to allow for proper cross-team alignment once exam schedules clear up.
+
+**Contractor Estimate:**
+- **Total Team Effort:** ~102 hours (12 team members × ~8.5 hours average covering codebase refactoring, replay features, UI updates, PR reviews, and release planning)
+- **Standard Canadian Startup Agency Rate:** $70 CAD / hour (blended agency rate for Canadian tech startups, discounted to provide competitive edge)
+- **Total Estimated Charge:** **$7,140 CAD**
+
+## Retrospective
+
+### What went well?
+
+...
+
+### What went wrong?
+
+End-of-semester exams and final project deadlines severely limited team availability, slowing overall output and delaying documentation updates. Despite good overall communication, some ambiguity around cross-team requirements—specifically how live game connections, player disconnects, and replay delivery should work between the Server and Viewer—led us to defer parts of the live viewer features. Furthermore, skipping full Jest test runs on CSS-only pull requests and renaming active branches caused minor regressions and split PR review histories.
+
+### What improvements did/will you make?
+...
+
+## Breakdown by individual
+
+#### @Strange4
+- #133 created 3 different kinds of matchmakers for the tournaments
+- #270 added a comprehensive user manual for the hosts of a competition
+- Added url fetching for websocket connections in the SDK for participants
+- Combined settings from all different aspects of the engine to make it easier to run
+- General bug fixes
+
+#### @kcrri
+- Refactored styles across the app for a more cohesive design, including global styles, admin, login, participant, access-denied, the top bar, and switch components
+- Refactored button styles across components for consistency
+- Restyled the file selector button in the code upload panel
+- Made the loading spinner dimensions and border responsive
+- Fixed the contrast of the disabled replay play icon
+- Enhanced live viewer styles and background
+- Reviewed team-website PRs
+
+#### @JenLys
+- Reviewed Viewer team PRs
+- Worked on and implemented the Display of Loading, not-found, and other error state messages for the user interacting with the Replay Viewer to view playbacks
+- Coordinated with the stakeholder to book dates on the calendar for testing dates (play tests) for Release 2 and 3
+- Coordinated the reservation of a lab room with Concordia's IITS for Release 2 testing (January 29th)
+
+#### @DallaliRim
+- Removed the mock scene from the Live Viewer and Replay Viewer so they use real game data instead. Mock scene is still kept for e2e testing
+- Refactored the viewer so it skips bad SSE messages instead of crashing
+- Went over Strange4's server/viewer tests and added missing ones (SSE route, renderable handlers, SSE change source, scene source, Live Viewer and Replay Viewer)
+
+#### @YehJordan
+- Refactored map initialization method in the viewer component’s renderer.
+- Thoroughly reviewed JenLys and benjaminsunliu’s PRs
+
+#### @Dopyo
+- Prevents host bots from creating test rooms when a human disconnects
+- PR reviews
+
+#### @Marian-Hristov
+- Worked on & integrated #276 Add Factories for diff build context strats
+- Added LanguageFactory for aggregation of language features (build context strategy, SDK generation)
+
+#### @benjaminsunliu
+- Worked on portraying the status of the connection between the live view renderer and the server's SSEs on the live viewer component
+- Reviewed PRs made by the viewer team
+
+#### @CanadianMaple-Syrup
+- Reviewed PRs
+- Added cancellation tokens to connections for proper connection management
+- Added meaningful design decisions for which patterns to use in our server
+
+#### @lucaieraci
+- Create the follow-up tasks for #49: put the leaderboard on the participant and admin dashboards, add the admin Show/Hide toggle, and replace the placeholder data with real scores once the game results are tracked.
+- Make sure the local admin override from #274 is never turned on outside localhost, and remove it once #219 is merged.
+- Address review comments before asking for approvals, or warn reviewers that pushing a fix will dismiss their approval.
+
+#### @nicolas-zampieri
+- Fixed the admin dashboard feature toggle bug that caused `403 Forbidden` errors in the local Docker environment. ([#273](https://github.com/Strange4/RenaEngine/issues/273))
+- Implemented local admin authorization while preserving backend authentication using `ADMIN_TOKEN`.
+- Updated Docker Compose to restrict both services to localhost for local development.
+- Resolved a game-server Docker startup issue by creating the replay directory with the correct permissions.
+- Added unit tests coverage for all implementation
+- Reviewed and merged the reusable leaderboard component ([#280](https://github.com/Strange4/RenaEngine/pull/280))
+- Reviewed the website changes for the host onboarding PR ([#278](https://github.com/Strange4/RenaEngine/pull/278))
+
+#### @SacciadisG
+- Thoroughly reviewed PRs
+- Participated in mid-capstone team meeting to ensure proper planning going forward
+- Planned iterations 5 & 6 moving forward for the website team
+- Implemented reusable 'past games list' UI component to showcase past games for replay & integrated it onto participant dashboard
