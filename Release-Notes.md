@@ -598,7 +598,9 @@ Provided that the team will soon enter Winter break and will have more time on i
 - General bug fixes
 
 #### @kcrri
--
+- Added participant token checks so the server confirms the session token is registered and active
+- Added a body size limit that stops reading oversized uploads early
+- Added tests in submission.test.ts (71 lines)
 
 #### @JenLys
 - Reviewed Viewer team PRs
