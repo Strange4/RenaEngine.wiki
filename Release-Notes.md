@@ -652,7 +652,6 @@ End-of-semester exams and final project deadlines severely limited team availabi
 - Reviewed the website changes for the host onboarding PR ([#278](https://github.com/Strange4/RenaEngine/pull/278))
 
 #### @SacciadisG
+- Met with website team & coordinated issues and work items until release 2
 - Thoroughly reviewed PRs
-- Participated in mid-capstone team meeting to ensure proper planning going forward
-- Planned iterations 5 & 6 moving forward for the website team
-- Implemented reusable 'past games list' UI component to showcase past games for replay & integrated it onto participant dashboard
+- Co-authored alongside Marc
