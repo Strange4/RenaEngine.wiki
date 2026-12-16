@@ -607,7 +607,7 @@ End-of-semester exams and final project deadlines severely limited team availabi
 
 #### @JenLys
 - Reviewed Viewer team PRs
-- Worked on and implemented the Display of Loading, not-found, and other error state messages for the user interacting with the Replay Viewer to view playbacks
+- Worked on and implemented the Display of Loading, not-found, and other error state messages for the user interacting with the Replay Viewer to view playbacks #265
 - Coordinated with the stakeholder to book dates on the calendar for testing dates (play tests) for Release 2 and 3
 - Coordinated the reservation of a lab room with Concordia's IITS for Release 2 testing (January 29th)
 
