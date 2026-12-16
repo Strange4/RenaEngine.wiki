@@ -563,30 +563,31 @@ To prevent visual regressions and broken workflows, the team will run the full J
 
 ## Overall summary
 
-In Iteration 6, the team focused ....
+In Iteration 6, the team focused on closing out the replay flow, building tooling for running competitions, and tightening up the server's architecture and local development setup. Even with finals, the team delivered some important elements: three tournament matchmakers, a host user manual, a reusable leaderboard component, a reusable Replay Viewer button, loading and error states in the Replay Viewer, connection status on the Live Viewer, cancellation tokens for websocket connections, and language factories on the server. Testing the game more widely also showed us three major missing features (participant docs on the website, better error feedback in the participant SDK, and a more complete event system), which now feed into planning over the winter break. Dates for the Release 2 and 3 playtests are booked, and the Release 2 lab session is set for January 29th from 2pm till 8pm in the same lab room as before.
 
 ## Velocity and Contractor Estimate
 
-Due to busy end-of-semester schedules and final exams, team availability was lower than in previous sprints, resulting in fewer hours logged overall. However, by prioritizing core refactoring, replay mechanics, and essential UI controls, the team maintained steady progress and merged well-tested updates across all sub-teams. Several complex live-viewing tasks were pushed to the next iteration to allow for proper cross-team alignment once exam schedules clear up.
+Due to busy end-of-semester schedules and final exams, team availability was down again just as in the last iteration, resulting in fewer hours logged overall. However, by prioritizing core refactoring, replay mechanics, etc, the team maintained steady progress and merged well-tested updates across all sub-teams. There were also no blocking tasks, and work was merged steadily across all sub-teams. Larger follow-ups, such as wiring the replay button into the past games list and putting the leaderboard on the dashboards, were split into their own tasks for the upcoming iteration since the break would give our team more "wiggle-room" as it is longer.
 
 **Contractor Estimate:**
 - **Total Team Effort:** ~102 hours (12 team members × ~8.5 hours average covering codebase refactoring, replay features, UI updates, PR reviews, and release planning)
 - **Standard Canadian Startup Agency Rate:** $70 CAD / hour (blended agency rate for Canadian tech startups, discounted to provide competitive edge)
 - **Total Estimated Charge:** **$7,140 CAD**
 
-## Retrospective
+## Retrospective [AI helped me summarize this part, rest assured- more than half is human-written]
 
 ### What went well?
 
-...
+Planning around exams paid off. Tasks were assigned based on each member's availability, sub-teams set in-sprint deadlines for PRs and reviews, and everyone finished their assigned work without blocking anyone else. Members kept sharing when they could work, which made scheduling reviews easier. Code reviews stayed specific and useful. For example, a review of the leaderboard component caught an O(n²) ranking loop, which was rewritten into a single pass before merging. Small, focused PRs like the Replay Viewer button were reviewed and merged within about an hour. Playtesting the game also turned out to be valuable: it showed us three major missing features to prioritize next. Finally, we coordinated with our stakeholder and Concordia's IITS so the Release 2 and 3 playtests are already scheduled.
 
 ### What went wrong?
 
-End-of-semester exams and final project deadlines severely limited team availability, slowing overall output and delaying documentation updates. Despite good overall communication, some ambiguity around cross-team requirements—specifically how live game connections, player disconnects, and replay delivery should work between the Server and Viewer—led us to defer parts of the live viewer features. Furthermore, skipping full Jest test runs on CSS-only pull requests and renaming active branches caused minor regressions and split PR review histories.
+End-of-semester exams and final project deadlines severely limited team availability, slowing overall output and delaying documentation updates. For some teams, PRs stayed open longer than they should have. Pushing fixes to a PR also dismissed existing approvals, which forced extra review rounds. The 2.9 replay chain (#263 → #264 → #265 → #281) depended on earlier tasks landing first, which made it hard to finish the last pieces early, and the past games list Replay button is still disabled. Local setup issues also got in the way of feature work: a missing replay directory with the wrong permissions kept the game server from starting, and the example environment file left a port placeholder in the game server URL. Finally, the server testing manual reached the Viewer team after most of their tasks were done, and the leaderboard still uses placeholder data because game results aren't tracked yet.
+
 
 ### What improvements did/will you make?
-...
 
+Provided that the team will soon enter Winter break and will have more time on its hands we plan to advance on our tasks, reviewing PRs within 24hours of them being made. For future iterations, we'll scale sprint scope to the time we actually have during known busy periods, and check parent-story dependencies before starting dependent tickets. We also hope to add a Docker smoke test to CI and a configuration test that checks the example environment file resolves to the correct game server URL. Moreover, as an improvement for better clarity, we plan on creating roadmaps for the server and viewer teams covering the longer winter-break iteration, starting with the remaining bug fixes and QOL items in #164. We'll also clearly define the Viewer team's upcoming responsibilities as members move to other sub-teams. Lastly, we'll open follow-up issues so nothing is forgotten (wiring ReplayViewerButton into PastGamesList, showing the leaderboard on the dashboards with an admin Show/Hide toggle, and using real scores once game results are tracked), and get more of the team playtesting the game now that everyone knows how to play.
 ## Breakdown by individual
 
 #### @Strange4
@@ -597,13 +598,7 @@ End-of-semester exams and final project deadlines severely limited team availabi
 - General bug fixes
 
 #### @kcrri
-- Refactored styles across the app for a more cohesive design, including global styles, admin, login, participant, access-denied, the top bar, and switch components
-- Refactored button styles across components for consistency
-- Restyled the file selector button in the code upload panel
-- Made the loading spinner dimensions and border responsive
-- Fixed the contrast of the disabled replay play icon
-- Enhanced live viewer styles and background
-- Reviewed team-website PRs
+-
 
 #### @JenLys
 - Reviewed Viewer team PRs
@@ -612,13 +607,8 @@ End-of-semester exams and final project deadlines severely limited team availabi
 - Coordinated the reservation of a lab room with Concordia's IITS for Release 2 testing (January 29th)
 
 #### @DallaliRim
-- Removed the mock scene from the Live Viewer and Replay Viewer so they use real game data instead. Mock scene is still kept for e2e testing
-- Refactored the viewer so it skips bad SSE messages instead of crashing
-- Went over Strange4's server/viewer tests and added missing ones (SSE route, renderable handlers, SSE change source, scene source, Live Viewer and Replay Viewer)
 
 #### @YehJordan
-- Refactored map initialization method in the viewer component’s renderer.
-- Thoroughly reviewed JenLys and benjaminsunliu’s PRs
 
 #### @Dopyo
 - Prevents host bots from creating test rooms when a human disconnects
