@@ -607,8 +607,12 @@ Provided that the team will soon enter Winter break and will have more time on i
 - Coordinated the reservation of a lab room with Concordia's IITS for Release 2 testing (January 29th)
 
 #### @DallaliRim
+-Reviewed Viewer team PRs
+-Worked on and implemented Fetch the recording and pass it to the Replay Viewer #264
 
 #### @YehJordan
+-Reviewed Viewer team PRs
+-Worked on and implemented Replay API route #263
 
 #### @Dopyo
 - Prevents host bots from creating test rooms when a human disconnects
