@@ -52,6 +52,13 @@ Please ensure that you have all the installation requirements for making a game 
 
 You now have the competition running on `http://localhost:3000`
 
+# Creating users
+To have anyone play (including yourself) you need to create a user for that player.
+
+To create a user:
+1. Log in as an administrator
+2. On the dashboard, click "GENERATE TOKEN"
+3. Copy the token and give it to a participant.
 # Playing your own game
 If you'd like to play your own game, you can play-test against the house bot by writing your own bot.
 1. Navigate to `http://localhost:3000` and login as admin (or any other created user)
@@ -65,10 +72,6 @@ If you'd like to play your own game, you can play-test against the house bot by 
 To allow participants to participate in your competition you need:
 1. Create users for each participating team (that all submit the same bot)
 2. Give them the URL of the server you just started
-### Creating users
-
-# **TODO**: MAKE WEBSITE TEAM CREATE A STEP BY STEP INSTRUCTION LIST FOR CREATING USERS
-
 ### URL Setup
 
 Participants need to know where the server is hosted in order to connect to it.
