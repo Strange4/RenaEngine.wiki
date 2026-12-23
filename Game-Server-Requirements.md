@@ -304,5 +304,5 @@ A game can end with an unforgivable action. When that happens, the game will sen
 Sent when a game sound needs to be be played.
 
 ```json
-{"eventType": "SOUND_PLAYED", "soundId": 1, "assetPath": "/assets/hit.mp4", "loop": true, "stop": true}
+{"eventType": "SOUND_PLAYED", "assetPath": "/assets/hit.mp4", "loop": true, "stop": true}
 ```
