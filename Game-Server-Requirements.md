@@ -264,6 +264,8 @@ A specific statistic about a player has been updated.
 ```ts
 interface PlayerStatsChangeEvent {
 	eventType: "PLAYER_STATS_CHANGE",
+	
+	// player_id to player_stat
 	playerStatistics: Record<string, PlayerStatsDiff>
 }
 
