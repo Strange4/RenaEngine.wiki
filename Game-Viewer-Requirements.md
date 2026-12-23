@@ -51,12 +51,12 @@ The game viewer should be able to scrub through all of these changes by going ba
 ```typescript
 interface GameRenderable {
 	id: string;
-	position: [number, number]; //tile size
-	assetPath: string;
-	size: [number, number]; //tile size
+	position?: [number, number]; //tile size
+	assetPath?: string;
+	size?: [number, number]; //tile size
 	rotation?: number, // 0, 90, 180, 270. Clockwise. Around the position tile
-	type: RenderableType;
-	layer: number; // higher is on top of lower. (e.g map is 0)
+	type?: RenderableType;
+	layer?: number; // higher is on top of lower. (e.g map is 0)
 	removed?: boolean; //optional boolean to mark removed elements
 }
 
@@ -66,8 +66,8 @@ enum RenderableType {
 	DECORATION
 }
 
-interface RenderableChange {
-	index: number,
+interface RenderableChangeEvent {
+	eventType: "RENDERABLE_CHANGE",
 	changes: Renderable[] // what changed since last index
 }
 ```

@@ -207,17 +207,46 @@ flowchart TD
 
 # Game Events
 
-To communicate with the renderer and record what is happening inside a game. Events about a game will be recorded.
+To communicate with the game viewer and record what is happening inside a game. Events about a game will be recorded.
 
 All events will be recorded in json format using text enums to differentiate between them.
 Events will be gathered into a json array and sent once per game update.
 
+For all events, only the fields that have changed will be sent out as events to save bandwith and memory. See each event specifically to see which fields are nullable.
+
 ```json
 // SSE Events
-// event1
-[{"eventType": "RENDERABLE_CHANGE"}, {"eventType": "SOUND_PLAYED"}]
-// event2
-[{"eventType": "RENDERABLE_CHANGE"}, {"eventType": "SCORE_UPDATED"}]
+{
+	"index": 0, // index of the current game tick
+	
+	// When no events have changed information, events is an emtpy array
+	"events": [
+	{
+		"eventType": "RENDERABLE_CHANGE",
+		"changes": [
+			{
+				"id": "sse-test",
+				"position": [1, 1],
+				"assetPath": "/sprites/test.png",
+				"size": [1, 1],
+				"type": "MAP",
+				"layer": 0
+			}
+		]
+	},
+	{
+		"eventType": "PLAYER_STATS_CHANGE",
+		"playerStatistics":
+		{
+			"pid123":
+			{
+				"score": 1,
+				"color": "blue"
+			}
+		}
+	}
+	]
+}
 ```
 #### RenderableChangeEvent
 
@@ -226,8 +255,27 @@ The renderable determines that some renderable state has changed. It has been ei
 See [Game Viewer Requirements](Game-Viewer-Requirements#Defintions)
 
 ```json
-{"eventType": "RENDERABLE_CHANGE", ...}
+{"eventType": "RENDERABLE_CHANGE", "changes": ...}
 ```
+
+#### PlayerStatsUpdatedEvent
+A specific statistic about a player has been updated. 
+
+```ts
+interface PlayerStatsChangeEvent {
+	eventType: "PLAYER_STATS_CHANGE",
+	playerStatistics: Record<string, PlayerStatsDiff>
+}
+
+interface PlayerStatsDiff {
+	score?: number,
+	color?: string,
+	
+	// Record of stat_id to stat_value
+	otherStats?: Record<string, string>
+}
+```
+
 #### GameStartedEvent
 Sent when the game has started.
 
@@ -248,14 +296,6 @@ A game can end with an unforgivable action. When that happens, the game will sen
 ```json
 {"eventType": "GAME_ENDED", "winners": ["playerId2"], "error": ["playerId1 did an unforgivable action: They didn't place their battleships correctly in the first turn"]}
 ```
-
-#### PlayerStateUpdatedEvent
-A specific statistic about a player has been updated. See which one
-
-```json
-{"eventType": "STAT_UPDATED", "playerId1": {"score": 10, "color": "blue"}}
-```
-
 #### SoundEvent
 > Note: This event will be implemented last due to its technical implementation cost compared to its value provided.
 
